@@ -4,407 +4,351 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="SHIRORA Creative Visual Studio | Mimari görselleştirme, yaratıcı tasarım ve sinematik projeler.">
+<meta name="description" content="SHIRORA Creative Visual Studio. Architecture, creative campaigns and cinematic visual experiences.">
 <title>SHIRORA | Creative Visual Studio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --brown: #241812;
-  --brown2: #35251d;
-  --cream: #f5f0e8;
-  --gold: #b8955a;
-  --muted: #a99b8b;
-  --white: #fffdf9;
+  --brown: #211711;
+  --brown2: #302219;
+  --cream: #f3eee5;
+  --gold: #bd9a62;
+  --muted: #b9aa98;
+  --line: rgba(189,154,98,.25);
 }
-
 * { box-sizing: border-box; margin: 0; padding: 0; }
-
 html { scroll-behavior: smooth; }
-
 body {
-  background: var(--cream);
-  color: var(--brown);
-  font-family: Georgia, "Times New Roman", serif;
+  background: var(--brown);
+  color: var(--cream);
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 300;
 }
-
 a { color: inherit; text-decoration: none; }
+button { font-family: inherit; }
 
 header {
-  height: 92px;
-  padding: 0 7%;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(33,23,17,.96);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(12px);
+}
+.nav {
+  max-width: 1400px;
+  min-height: 92px;
+  margin: auto;
+  padding: 14px 6%;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: var(--brown);
-  border-bottom: 1px solid rgba(184,149,90,.25);
-  position: sticky;
-  top: 0;
-  z-index: 20;
-}
-
-.logo img {
-  width: 175px;
-  max-height: 72px;
-  object-fit: contain;
-  display: block;
-}
-
-nav {
-  display: flex;
-  align-items: center;
   gap: 30px;
 }
-
-nav a {
-  color: #eee5d8;
-  font: 12px Arial, sans-serif;
-  letter-spacing: 1.2px;
-  transition: color .3s;
+.logo img { display: block; width: 155px; height: auto; }
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  font-size: 10px;
+  letter-spacing: 1.6px;
 }
-
-nav a:hover { color: var(--gold); }
-
+.nav-links a { color: var(--muted); transition: .3s; }
+.nav-links a:hover { color: var(--gold); }
 .menu-button {
   display: none;
+  color: var(--gold);
   background: none;
-  border: 1px solid var(--gold);
-  color: var(--cream);
-  padding: 9px 13px;
+  border: 0;
+  font-size: 26px;
   cursor: pointer;
 }
 
 .hero {
-  min-height: 680px;
-  background:
-    radial-gradient(ellipse at 75% 40%, rgba(184,149,90,.22), transparent 38%),
-    linear-gradient(120deg, #21150f, #39271d 65%, #21150f);
-  color: var(--white);
-  padding: 125px 9% 110px;
+  min-height: 690px;
+  padding: 120px 8%;
   display: flex;
   align-items: center;
+  justify-content: center;
+  text-align: center;
   position: relative;
   overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 45%, rgba(133,91,49,.2), transparent 60%),
+    linear-gradient(145deg, #211711, #302219 55%, #211711);
 }
-
-.hero::after {
-  content: "SHIRORA";
+.hero:before, .hero:after {
+  content: "";
   position: absolute;
-  right: -3%;
-  bottom: -45px;
-  font: bold 17vw Georgia, serif;
-  color: rgba(255,255,255,.025);
-  white-space: nowrap;
-  pointer-events: none;
+  width: 360px;
+  height: 360px;
+  border: 1px solid rgba(189,154,98,.13);
+  border-radius: 50%;
 }
-
-.hero-content { max-width: 760px; position: relative; z-index: 1; }
-
+.hero:before { top: -230px; left: -130px; }
+.hero:after { bottom: -250px; right: -100px; }
+.hero-content { max-width: 850px; position: relative; z-index: 1; }
 .eyebrow {
   color: var(--gold);
-  font: 11px Arial, sans-serif;
+  font-size: 10px;
   letter-spacing: 4px;
   text-transform: uppercase;
-  margin-bottom: 28px;
+  margin-bottom: 25px;
 }
-
+h1, h2, h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 400;
+}
 .hero h1 {
   font-size: clamp(48px, 7vw, 88px);
-  font-weight: 400;
-  line-height: 1.05;
-  margin-bottom: 28px;
+  line-height: 1.03;
+  margin-bottom: 25px;
 }
-
-.hero h1 span { color: var(--gold); font-style: italic; }
-
+.hero h1 span { color: var(--gold); }
 .hero p {
-  max-width: 570px;
-  color: #d4c7b8;
-  font: 15px/1.9 Arial, sans-serif;
-  margin-bottom: 38px;
+  max-width: 590px;
+  margin: auto;
+  color: var(--muted);
+  line-height: 1.9;
+  font-size: 14px;
 }
-
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
 .button {
   display: inline-block;
-  padding: 16px 27px;
+  padding: 15px 27px;
   border: 1px solid var(--gold);
-  color: var(--white);
-  font: 11px Arial, sans-serif;
+  color: var(--cream);
+  font-size: 10px;
   letter-spacing: 2px;
   text-transform: uppercase;
   transition: .3s;
 }
-
-.button:hover { background: var(--gold); color: var(--brown); }
+.button.primary { background: var(--gold); color: var(--brown); }
+.button:hover { background: var(--cream); color: var(--brown); border-color: var(--cream); }
 
 .section {
-  padding: 105px 8%;
+  max-width: 1400px;
+  margin: auto;
+  padding: 100px 7%;
 }
-
-.section-heading {
-  text-align: center;
-  max-width: 700px;
-  margin: 0 auto 55px;
-}
-
-.section-heading .eyebrow { margin-bottom: 17px; }
-
+.section-heading { text-align: center; margin-bottom: 55px; }
 .section-heading h2 {
-  font-size: clamp(34px, 5vw, 54px);
-  font-weight: 400;
-  margin-bottom: 18px;
+  font-size: clamp(38px, 5vw, 58px);
+  margin-bottom: 15px;
 }
-
 .section-heading p {
-  color: #776b60;
-  font: 14px/1.8 Arial, sans-serif;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
 }
 
-.departments {
+.divisions {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 24px;
 }
-
-.department {
-  min-height: 390px;
+.division {
+  min-height: 440px;
   padding: 45px;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  color: var(--white);
   position: relative;
   overflow: hidden;
-  background: linear-gradient(145deg, #5a4635, #241812);
+  border: 1px solid var(--line);
+  background: linear-gradient(145deg, #49372b, #211711 75%);
+  transition: .4s;
 }
-
-.department:nth-child(2) {
-  background: linear-gradient(145deg, #9a7950, #39251b);
+.division:nth-child(2) {
+  background: linear-gradient(145deg, #3d3029, #211711 75%);
 }
-
-.department::before {
+.division:before {
   content: "";
   position: absolute;
-  inset: 0;
-  border: 1px solid rgba(255,255,255,.16);
-  margin: 14px;
-  pointer-events: none;
+  width: 330px;
+  height: 330px;
+  border: 1px solid rgba(189,154,98,.22);
+  border-radius: 50%;
+  top: -170px;
+  right: -110px;
+  transition: .5s;
 }
-
-.department .number {
+.division:hover { transform: translateY(-5px); border-color: var(--gold); }
+.division:hover:before { transform: scale(1.2); }
+.division-number {
   color: var(--gold);
-  font: 12px Arial, sans-serif;
+  font-size: 11px;
   letter-spacing: 3px;
-  margin-bottom: 18px;
+  margin-bottom: 22px;
 }
-
-.department h3 {
-  font-size: clamp(30px, 4vw, 43px);
-  font-weight: 400;
-  margin-bottom: 14px;
+.division h3 { font-size: clamp(36px, 4vw, 52px); margin-bottom: 16px; }
+.division p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+  max-width: 410px;
 }
-
-.department p {
-  color: #e0d5c8;
-  font: 13px/1.8 Arial, sans-serif;
-  max-width: 390px;
-  margin-bottom: 25px;
-}
-
-.department a {
+.division-link {
+  margin-top: 30px;
   color: var(--gold);
-  font: 11px Arial, sans-serif;
+  font-size: 10px;
   letter-spacing: 2px;
 }
 
-.portfolio { background: var(--white); }
-
+.projects-section {
+  background: #f0e9de;
+  color: var(--brown);
+}
+.projects-inner { max-width: 1400px; margin: auto; padding: 100px 7%; }
+.projects-section .section-heading p { color: #75685b; }
 .filters {
   display: flex;
-  flex-wrap: wrap;
   justify-content: center;
-  gap: 12px;
+  flex-wrap: wrap;
+  gap: 10px;
   margin-bottom: 40px;
 }
-
 .filter {
   background: transparent;
-  border: 1px solid #c9bba8;
-  padding: 11px 17px;
+  border: 1px solid rgba(48,34,25,.25);
+  padding: 11px 18px;
   color: var(--brown);
-  cursor: pointer;
-  font: 11px Arial, sans-serif;
+  font-size: 10px;
   letter-spacing: 1px;
+  cursor: pointer;
+  transition: .3s;
 }
-
 .filter.active, .filter:hover {
   background: var(--brown);
-  border-color: var(--brown);
   color: var(--cream);
 }
-
-.projects {
+.project-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 22px;
 }
-
-.project {
-  background: var(--cream);
-  transition: transform .3s;
+.project-card {
+  border: 1px solid rgba(48,34,25,.14);
+  background: #e8dfd2;
+  transition: .3s;
 }
-
-.project:hover { transform: translateY(-5px); }
-
+.project-card:hover { transform: translateY(-5px); }
 .project-visual {
-  height: 250px;
+  min-height: 245px;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, #d7c9b5, #806b55);
-  color: rgba(255,255,255,.85);
-  font: 11px Arial, sans-serif;
-  letter-spacing: 2px;
   text-align: center;
   padding: 20px;
+  background:
+    linear-gradient(135deg, rgba(189,154,98,.16), transparent),
+    #34261d;
+  color: rgba(243,238,229,.8);
 }
-
-.project:nth-child(2n) .project-visual {
-  background: linear-gradient(135deg, #514136, #a58a69);
+.project-visual span {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 25px;
+  letter-spacing: 1px;
 }
-
-.project-info { padding: 23px; }
-
+.project-info { padding: 22px; }
 .project-info small {
-  color: #98794e;
-  font: 10px Arial, sans-serif;
+  color: #967344;
+  font-size: 9px;
   letter-spacing: 2px;
   text-transform: uppercase;
 }
-
-.project-info h3 {
-  font-size: 23px;
-  font-weight: 400;
-  margin: 10px 0;
-}
-
+.project-info h3 { font-size: 26px; margin-top: 8px; }
 .project-info p {
-  color: #776b60;
-  font: 12px/1.7 Arial, sans-serif;
+  color: #75685b;
+  font-size: 11px;
+  line-height: 1.7;
+  margin-top: 8px;
 }
-
-.services {
-  background: var(--brown);
-  color: var(--cream);
-}
+.project-card[hidden] { display: none; }
 
 .services-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 35px;
+  gap: 30px;
 }
+.service { padding: 28px 0; border-top: 1px solid var(--line); }
+.service-number { color: var(--gold); font-size: 11px; letter-spacing: 2px; }
+.service h3 { font-size: 28px; margin: 15px 0; }
+.service p { color: var(--muted); font-size: 12px; line-height: 1.9; }
 
-.service {
-  border-top: 1px solid rgba(184,149,90,.55);
-  padding-top: 25px;
-}
-
-.service span {
-  color: var(--gold);
-  font: 12px Arial, sans-serif;
-}
-
-.service h3 {
-  font-size: 24px;
-  font-weight: 400;
-  margin: 18px 0 12px;
-}
-
-.service p {
-  color: #c2b4a5;
-  font: 13px/1.8 Arial, sans-serif;
-}
-
-.about {
-  text-align: center;
-  max-width: 850px;
+.about { background: var(--brown2); }
+.about-inner {
+  max-width: 1100px;
   margin: auto;
-}
-
-.about h2 {
-  font-size: clamp(35px, 5vw, 55px);
-  font-weight: 400;
-  margin-bottom: 25px;
-}
-
-.about p {
-  color: #75695d;
-  font: 14px/2 Arial, sans-serif;
-}
-
-.contact {
-  background: #e9dfd1;
+  padding: 100px 7%;
   text-align: center;
-  padding: 95px 8%;
+}
+.about-inner h2 { font-size: clamp(38px, 5vw, 58px); margin-bottom: 25px; }
+.about-inner p {
+  max-width: 760px;
+  margin: auto;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
 }
 
-.contact h2 {
-  font-size: clamp(35px, 5vw, 55px);
-  font-weight: 400;
-  margin-bottom: 20px;
-}
-
+.contact { text-align: center; padding: 110px 7%; }
+.contact h2 { font-size: clamp(40px, 6vw, 65px); margin-bottom: 20px; }
 .contact p {
-  color: #776b60;
-  font: 14px/1.8 Arial, sans-serif;
-  margin-bottom: 30px;
+  color: var(--muted);
+  font-size: 13px;
+  margin: 0 auto 30px;
+  line-height: 1.8;
 }
-
-.contact .button {
-  background: var(--brown);
-  color: var(--cream);
-}
-
 footer {
-  background: var(--brown);
-  color: #c8b9a7;
-  padding: 35px 8%;
+  border-top: 1px solid var(--line);
+  padding: 28px 7%;
   display: flex;
   justify-content: space-between;
   gap: 20px;
   flex-wrap: wrap;
-  font: 11px Arial, sans-serif;
+  color: var(--muted);
+  font-size: 10px;
   letter-spacing: 1px;
 }
-
-footer strong { color: var(--gold); }
+footer span { color: var(--gold); }
 
 @media (max-width: 850px) {
-  nav {
+  .nav { min-height: 75px; }
+  .nav-links {
     display: none;
     position: absolute;
-    top: 92px;
+    top: 75px;
     left: 0;
     right: 0;
     padding: 25px;
     background: var(--brown);
     flex-direction: column;
     align-items: flex-start;
+    border-bottom: 1px solid var(--line);
   }
-
-  nav.open { display: flex; }
+  .nav-links.open { display: flex; }
   .menu-button { display: block; }
-  .projects { grid-template-columns: repeat(2, 1fr); }
-  .services-grid { grid-template-columns: 1fr 1fr; }
+  .divisions { grid-template-columns: 1fr; }
+  .project-grid { grid-template-columns: repeat(2, 1fr); }
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
 }
-
-@media (max-width: 600px) {
-  header { padding: 0 5%; }
-  .logo img { width: 145px; }
+@media (max-width: 560px) {
   .hero { min-height: 590px; padding: 90px 7%; }
-  .section { padding: 75px 6%; }
-  .departments, .projects, .services-grid { grid-template-columns: 1fr; }
-  .department { min-height: 330px; padding: 35px; }
-  .project-visual { height: 230px; }
+  .section { padding: 75px 7%; }
+  .division { min-height: 370px; padding: 30px; }
+  .project-grid, .services-grid { grid-template-columns: 1fr; }
+  .projects-inner { padding: 75px 7%; }
   footer { flex-direction: column; text-align: center; }
 }
 </style>
@@ -413,222 +357,250 @@ footer strong { color: var(--gold); }
 <body>
 
 <header>
-  <a class="logo" href="#anasayfa">
-    <img src="shirora-logo.png" alt="SHIRORA Creative Visual Studio">
-  </a>
-
-  <button class="menu-button" onclick="toggleMenu()">MENÜ</button>
-
-  <nav id="navigation">
-    <a href="#anasayfa" onclick="closeMenu()">ANA SAYFA</a>
-    <a href="#alanlar" onclick="closeMenu()">ÇALIŞMA ALANLARI</a>
-    <a href="#portfoy" onclick="closeMenu()">PORTFÖY</a>
-    <a href="#hizmetler" onclick="closeMenu()">HİZMETLER</a>
-    <a href="#hakkimizda" onclick="closeMenu()">HAKKIMIZDA</a>
-    <a href="#iletisim" onclick="closeMenu()">İLETİŞİM</a>
+  <nav class="nav">
+    <a class="logo" href="#anasayfa">
+      <img src="shirora-logo.png" alt="SHIRORA Creative Visual Studio">
+    </a>
+    <button class="menu-button" id="menuButton" aria-label="Menüyü aç">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#anasayfa">ANA SAYFA</a>
+      <a href="#alanlar">ÇALIŞMA ALANLARI</a>
+      <a href="#projeler">PORTFÖY</a>
+      <a href="#hizmetler">HİZMETLER</a>
+      <a href="#hakkimizda">STÜDYO</a>
+      <a href="#iletisim">İLETİŞİM</a>
+    </div>
   </nav>
 </header>
 
 <main>
 <section class="hero" id="anasayfa">
   <div class="hero-content">
-    <div class="eyebrow">SHIRORA · CREATIVE VISUAL STUDIO</div>
-    <h1>Hayallere<br> <span>görünürlük</span> kazandırıyoruz.</h1>
+    <div class="eyebrow">Creative Visual Studio</div>
+    <h1>Ideas into <span>Visual</span><br>Experiences.</h1>
     <p>
-      Mimari görselleştirmeden yaratıcı reklam filmlerine,
-      fikirleri güçlü görsel deneyimlere dönüştürüyoruz.
-      Tasarım, estetik ve teknolojiyi aynı vizyonda buluşturuyoruz.
+      Mimari dünyadan yaratıcı kampanyalara uzanan,
+      estetik ve güçlü görsel anlatımlar tasarlıyoruz.
+      Her projeye kendine özgü bir bakış açısıyla yaklaşıyoruz.
     </p>
-    <a class="button" href="#portfoy">ÇALIŞMALARIMIZI KEŞFEDİN</a>
+    <div class="hero-actions">
+      <a href="#projeler" class="button primary">Portföyü Keşfet</a>
+      <a href="#iletisim" class="button">Bizimle İletişime Geç</a>
+    </div>
   </div>
 </section>
 
 <section class="section" id="alanlar">
   <div class="section-heading">
-    <div class="eyebrow">NE YAPIYORUZ?</div>
-    <h2>İki farklı dünya. Tek yaratıcı vizyon.</h2>
-    <p>Farklı sektörler için özgün, estetik ve etkileyici görsel çözümler.</p>
+    <div class="eyebrow">What We Create</div>
+    <h2>İki Dünya. Tek Yaratıcı Vizyon.</h2>
+    <p>Farklı disiplinleri, ortak bir estetik anlayışla buluşturuyoruz.</p>
   </div>
 
-  <div class="departments">
-    <article class="department">
-      <div class="number">01 / ARCHITECTURE</div>
-      <h3>SHIRORA Architecture</h3>
-      <p>Mimari görselleştirme, dış ve iç mekân tasarımları, mimari animasyon ve proje sunumları.</p>
-      <a href="#portfoy">MİMARİ ÇALIŞMALARI GÖRÜN →</a>
-    </article>
+  <div class="divisions">
+    <a class="division" href="#projeler">
+      <div class="division-number">01 / ARCHITECTURE</div>
+      <h3>Architecture</h3>
+      <p>
+        Mimari görselleştirme, iç mekân tasarımı,
+        peyzaj ve mimari film çalışmaları.
+        Mekânları henüz var olmadan görünür kılıyoruz.
+      </p>
+      <div class="division-link">MİMARİ PROJELERİ KEŞFET ↗</div>
+    </a>
 
-    <article class="department">
-      <div class="number">02 / CREATIVE</div>
-      <h3>SHIRORA Creative</h3>
-      <p>Markalar için reklam filmleri, ürün tanıtımları, moda, güzellik ve yaratıcı görsel içerikler.</p>
-      <a href="#portfoy">KREATİF ÇALIŞMALARI GÖRÜN →</a>
-    </article>
-  </div>
-</section>
-
-<section class="section portfolio" id="portfoy">
-  <div class="section-heading">
-    <div class="eyebrow">SEÇİLMİŞ ÇALIŞMALAR</div>
-    <h2>Portföyümüz</h2>
-    <p>Her proje, kendi hikâyesini anlatan özgün bir görsel deneyimdir.</p>
-  </div>
-
-  <div class="filters">
-    <button class="filter active" onclick="filterProjects('all',this)">TÜMÜ</button>
-    <button class="filter" onclick="filterProjects('architecture',this)">MİMARİ</button>
-    <button class="filter" onclick="filterProjects('interior',this)">İÇ MEKÂN</button>
-    <button class="filter" onclick="filterProjects('creative',this)">KREATİF</button>
-    <button class="filter" onclick="filterProjects('film',this)">FİLMLER</button>
-  </div>
-
-  <div class="projects">
-    <article class="project" data-category="architecture">
-      <div class="project-visual">PROJE GÖRSELİ EKLENECEK</div>
-      <div class="project-info">
-        <small>ARCHITECTURE</small>
-        <h3>Nova Garden</h3>
-        <p>Modern yaşam için mimari görselleştirme projesi.</p>
-      </div>
-    </article>
-
-    <article class="project" data-category="architecture">
-      <div class="project-visual">PROJE GÖRSELİ EKLENECEK</div>
-      <div class="project-info">
-        <small>ARCHITECTURE</small>
-        <h3>SHIRORA Residence</h3>
-        <p>Çağdaş çizgilerle tasarlanmış villa konsepti.</p>
-      </div>
-    </article>
-
-    <article class="project" data-category="interior">
-      <div class="project-visual">PROJE GÖRSELİ EKLENECEK</div>
-      <div class="project-info">
-        <small>INTERIOR</small>
-        <h3>The Art of Living</h3>
-        <p>İç mekân estetiği ve yaşam alanı tasarımı.</p>
-      </div>
-    </article>
-
-    <article class="project" data-category="architecture">
-      <div class="project-visual">PROJE GÖRSELİ EKLENECEK</div>
-      <div class="project-info">
-        <small>ARCHITECTURE</small>
-        <h3>Urban Living</h3>
-        <p>Modern konut mimarisi ve proje sunumu.</p>
-      </div>
-    </article>
-
-    <article class="project" data-category="creative">
-      <div class="project-visual">PROJE GÖRSELİ EKLENECEK</div>
-      <div class="project-info">
-        <small>CREATIVE CAMPAIGN</small>
-        <h3>Fashion & Beauty</h3>
-        <p>Moda ve güzellik dünyası için görsel anlatım.</p>
-      </div>
-    </article>
-
-    <article class="project" data-category="film">
-      <div class="project-visual">PROJE GÖRSELİ EKLENECEK</div>
-      <div class="project-info">
-        <small>CINEMATIC FILM</small>
-        <h3>Automotive Film</h3>
-        <p>Hareket, atmosfer ve sinematik hikâye anlatımı.</p>
-      </div>
-    </article>
+    <a class="division" href="#projeler">
+      <div class="division-number">02 / CREATIVE</div>
+      <h3>Creative</h3>
+      <p>
+        Moda, güzellik, ürün reklamları, marka kampanyaları
+        ve sinematik görsel anlatımlar.
+        Fikirleri etkileyici deneyimlere dönüştürüyoruz.
+      </p>
+      <div class="division-link">YARATICI PROJELERİ KEŞFET ↗</div>
+    </a>
   </div>
 </section>
 
-<section class="section services" id="hizmetler">
+<section class="projects-section" id="projeler">
+  <div class="projects-inner">
+    <div class="section-heading">
+      <div class="eyebrow">Selected Works</div>
+      <h2>Seçili Projeler</h2>
+      <p>Farklı alanlarda ürettiğimiz görsel çalışmalarımızdan bir seçki.</p>
+    </div>
+
+    <div class="filters">
+      <button class="filter active" data-filter="all">TÜMÜ</button>
+      <button class="filter" data-filter="architecture">MİMARİ</button>
+      <button class="filter" data-filter="interior">İÇ MEKÂN</button>
+      <button class="filter" data-filter="fashion">MODA & GÜZELLİK</button>
+      <button class="filter" data-filter="commercial">REKLAM & ÜRÜN</button>
+      <button class="filter" data-filter="film">SİNEMATİK FİLM</button>
+    </div>
+
+    <div class="project-grid">
+
+      <article class="project-card" data-category="architecture">
+        <div class="project-visual"><span>NOVA GARDEN</span></div>
+        <div class="project-info">
+          <small>Architecture / Residential</small>
+          <h3>Nova Garden</h3>
+          <p>Çağdaş yaşam alanı için mimari görselleştirme.</p>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="architecture">
+        <div class="project-visual"><span>SHIRORA RESIDENCE</span></div>
+        <div class="project-info">
+          <small>Architecture / Villa Concept</small>
+          <h3>SHIRORA Residence</h3>
+          <p>Modern villa konsepti ve mimari sunum filmi.</p>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="interior">
+        <div class="project-visual"><span>THE ART OF LIVING</span></div>
+        <div class="project-info">
+          <small>Interior Design</small>
+          <h3>The Art of Living</h3>
+          <p>İç mekân atmosferi ve yaşam alanı tasarımı.</p>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="fashion">
+        <div class="project-visual"><span>FASHION STORIES</span></div>
+        <div class="project-info">
+          <small>Fashion / Campaign</small>
+          <h3>Fashion & Beauty</h3>
+          <p>Moda ve güzellik dünyası için yaratıcı görsel anlatım.</p>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="commercial">
+        <div class="project-visual"><span>PRODUCT STORIES</span></div>
+        <div class="project-info">
+          <small>Product / Advertising</small>
+          <h3>Product Campaigns</h3>
+          <p>Ürün kimliğini öne çıkaran reklam ve kampanya çalışmaları.</p>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="film">
+        <div class="project-visual"><span>CINEMATIC MOTION</span></div>
+        <div class="project-info">
+          <small>Automotive / Film</small>
+          <h3>Cinematic Films</h3>
+          <p>Hareket, atmosfer ve hikâye odaklı sinematik filmler.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="section" id="hizmetler">
   <div class="section-heading">
-    <div class="eyebrow">HİZMETLERİMİZ</div>
-    <h2>Fikirden görsel deneyime.</h2>
-    <p style="color:#c2b4a5">Projelerin ihtiyaçlarına göre yaratıcı ve görsel çözümler üretiyoruz.</p>
+    <div class="eyebrow">Our Services</div>
+    <h2>Yaratıcı Çözümler</h2>
+    <p>Fikir aşamasından son sunuma kadar görsel üretim süreçleri.</p>
   </div>
 
   <div class="services-grid">
-    <article class="service">
-      <span>01</span>
+    <div class="service">
+      <div class="service-number">01</div>
       <h3>Mimari Görselleştirme</h3>
-      <p>Dış mekân, iç mekân, çevre düzenleme ve mimari konsept görselleri.</p>
-    </article>
-    <article class="service">
-      <span>02</span>
+      <p>Dış mekân, iç mekân, peyzaj ve mimari konsept sunumları.</p>
+    </div>
+    <div class="service">
+      <div class="service-number">02</div>
       <h3>Mimari Filmler</h3>
-      <p>Projelerin atmosferini ve mekânsal hikâyesini anlatan sinematik sunumlar.</p>
-    </article>
-    <article class="service">
-      <span>03</span>
-      <h3>Reklam ve Ürün Filmleri</h3>
-      <p>Markalar için yaratıcı kampanyalar ve ürün odaklı görsel içerikler.</p>
-    </article>
-    <article class="service">
-      <span>04</span>
-      <h3>Moda ve Güzellik</h3>
-      <p>Moda, kozmetik ve yaşam tarzı markaları için görsel üretim.</p>
-    </article>
-    <article class="service">
-      <span>05</span>
-      <h3>Yaratıcı Tasarım</h3>
-      <p>Marka kimliğini destekleyen özgün görsel fikirler ve sunumlar.</p>
-    </article>
-    <article class="service">
-      <span>06</span>
-      <h3>Dijital İçerik</h3>
-      <p>Dijital platformlar için yaratıcı ve etkileyici görsel anlatımlar.</p>
-    </article>
+      <p>Projelerin atmosferini ve mekânsal deneyimini anlatan filmler.</p>
+    </div>
+    <div class="service">
+      <div class="service-number">03</div>
+      <h3>Marka Kampanyaları</h3>
+      <p>Markalara özel reklam konseptleri ve yaratıcı kampanyalar.</p>
+    </div>
+    <div class="service">
+      <div class="service-number">04</div>
+      <h3>Moda & Güzellik</h3>
+      <p>Moda, kozmetik ve güzellik markaları için görsel içerikler.</p>
+    </div>
+    <div class="service">
+      <div class="service-number">05</div>
+      <h3>Ürün Tanıtımları</h3>
+      <p>Ürünleri öne çıkaran reklam filmleri ve kampanya görselleri.</p>
+    </div>
+    <div class="service">
+      <div class="service-number">06</div>
+      <h3>Sinematik İçerik</h3>
+      <p>Markalar ve projeler için hikâye odaklı video üretimi.</p>
+    </div>
   </div>
 </section>
 
-<section class="section" id="hakkimizda">
-  <div class="about">
-    <div class="eyebrow">SHIRORA HAKKINDA</div>
-    <h2>Estetik, teknoloji ve hayal gücünün buluşma noktası.</h2>
+<section class="about" id="hakkimizda">
+  <div class="about-inner">
+    <div class="eyebrow">About SHIRORA</div>
+    <h2>Estetik. Vizyon. Hikâye.</h2>
     <p>
-      SHIRORA Creative Visual Studio; mimari, tasarım ve görsel hikâye
-      anlatımını bir araya getiren yaratıcı bir stüdyodur.
-      Her projeye kendi karakterini kazandırmayı, fikirleri etkileyici
-      görsel deneyimlere dönüştürmeyi amaçlar.
+      SHIRORA, mimari görselleştirme ve yaratıcı görsel üretim
+      alanlarında çalışan bağımsız bir creative visual studio'dur.
+      Tasarım, teknoloji ve görsel hikâye anlatımını bir araya
+      getirerek fikirleri etkileyici deneyimlere dönüştürür.
+      Her projenin kendine özgü karakterini keşfeder ve bunu
+      güçlü bir görsel dile taşır.
     </p>
   </div>
 </section>
 
 <section class="contact" id="iletisim">
-  <div class="eyebrow">BİRLİKTE ÜRETELİM</div>
-  <h2>Yeni bir proje mi düşünüyorsunuz?</h2>
-  <p>Fikrinizi konuşalım. Birlikte güçlü bir görsel hikâye oluşturalım.</p>
-  <a class="button" href="mailto:info@shirora.com">PROJENİZİ PAYLAŞIN</a>
+  <div class="eyebrow">Start a Project</div>
+  <h2>Birlikte Üretelim.</h2>
+  <p>
+    Yeni bir proje, yaratıcı iş birliği veya teklif için
+    bizimle iletişime geçebilirsiniz.
+  </p>
+  <a class="button primary" href="https://www.instagram.com/" target="_blank" rel="noopener">
+    Instagram Üzerinden İletişim
+  </a>
 </section>
 </main>
 
 <footer>
-  <div><strong>SHIRORA</strong> · CREATIVE VISUAL STUDIO</div>
-  <div>© 2026 SHIRORA. TÜM HAKLARI SAKLIDIR.</div>
+  <div>© 2026 <span>SHIRORA</span> Creative Visual Studio</div>
+  <div>Ideas into Visual Experiences.</div>
 </footer>
 
 <script>
-function toggleMenu() {
-  document.getElementById("navigation").classList.toggle("open");
-}
+const menuButton = document.getElementById('menuButton');
+const navLinks = document.getElementById('navLinks');
 
-function closeMenu() {
-  document.getElementById("navigation").classList.remove("open");
-}
+menuButton.addEventListener('click', () => {
+  navLinks.classList.toggle('open');
+});
 
-function filterProjects(category, button) {
-  document.querySelectorAll(".filter").forEach(item => {
-    item.classList.remove("active");
+navLinks.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => navLinks.classList.remove('open'));
+});
+
+const filterButtons = document.querySelectorAll('.filter');
+const projectCards = document.querySelectorAll('.project-card');
+
+filterButtons.forEach(button => {
+  button.addEventListener('click', () => {
+    const selected = button.dataset.filter;
+
+    filterButtons.forEach(item => item.classList.remove('active'));
+    button.classList.add('active');
+
+    projectCards.forEach(card => {
+      const matches = selected === 'all' || card.dataset.category === selected;
+      card.hidden = !matches;
+    });
   });
-
-  button.classList.add("active");
-
-  document.querySelectorAll(".project").forEach(project => {
-    const match = category === "all" ||
-      project.dataset.category === category;
-
-    project.style.display = match ? "" : "none";
-  });
-}
+});
 </script>
 
 </body>
