@@ -254,12 +254,12 @@ h1, h2, h3 {
 }
 .project-card:hover { transform: translateY(-5px); }
 .project-visual {
-  min-height: 245px;
+  aspect-ratio: 16/9;
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 20px;
+  padding: 0;
   background:
     linear-gradient(135deg, rgba(189,154,98,.16), transparent),
     #34261d;
@@ -267,7 +267,7 @@ h1, h2, h3 {
 }
 .project-visual img {
     width: 100%;
-    height: 245px;
+    height: 100%;
     object-fit: contain;
     display: block;
 }
@@ -460,7 +460,7 @@ footer span { color: var(--gold); }
 
       <article class="project-card" data-category="architecture">
        <div class="project-visual">
-    <img src="assets/a.üstü.png" alt="Nova Garden dış mimari görünümü">
+    <img src="assets/nova-garden-kapak.png.png" alt="Nova Garden dış mimari görünümü">
 </div>
         <div class="project-info">
           <small>Architecture / Residential</small>
