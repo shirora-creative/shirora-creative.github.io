@@ -1,0 +1,683 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SHIRORA Boutique Hotel | SHIRORA Creative Visual Studio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body {
+    background:#f3eee5;
+    color:#241812;
+    font-family:'Montserrat',sans-serif;
+}
+
+header {
+    background:#241812;
+    padding:18px 7%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+header img {
+    width:160px;
+}
+
+header a {
+    color:#f3eee5;
+    text-decoration:none;
+    font-size:11px;
+    letter-spacing:2px;
+}
+
+.hero {
+    position:relative;
+    min-height:75vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    background:linear-gradient(rgba(36,24,18,.25),rgba(36,24,18,.65)),url('assets/hotel-kapak.png') center/cover;
+    color:white;
+    padding:50px 20px;
+}
+
+.eyebrow {
+    font-size:11px;
+    letter-spacing:4px;
+    color:#b99662;
+    margin-bottom:15px;
+}
+
+h1,h2,h3 {
+    font-family:'Cormorant Garamond',serif;
+    font-weight:500;
+}
+
+h1 {
+    font-size:clamp(45px,7vw,95px);
+}
+
+h2 {
+    font-size:clamp(32px,4vw,52px);
+    margin-bottom:30px;
+}
+
+.hero p {
+    margin-top:15px;
+    letter-spacing:3px;
+    font-size:12px;
+}
+
+.intro {
+    max-width:1100px;
+    margin:auto;
+    padding:75px 6%;
+    text-align:center;
+}
+
+.intro p {
+    font-size:15px;
+    line-height:1.9;
+}
+
+.details {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+.detail {
+    border-top:1px solid #b99662;
+    padding-top:20px;
+}
+
+.detail small {
+    display:block;
+    color:#8d7357;
+    letter-spacing:2px;
+    font-size:10px;
+    margin-bottom:10px;
+}
+
+.detail strong {
+    font-family:'Cormorant Garamond',serif;
+    font-size:25px;
+    font-weight:600;
+}
+
+.section-nav {
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px 25px;
+    padding:25px 6%;
+    background:#241812;
+}
+
+.section-nav a {
+    color:#e4d3b8;
+    text-decoration:none;
+    font-size:10px;
+    letter-spacing:1.5px;
+}
+
+.section-nav a:hover {
+    color:white;
+}
+
+html {
+    scroll-behavior:smooth;
+}
+
+.gallery-section {
+    max-width:1400px;
+    margin:auto;
+    padding:65px 6%;
+}
+
+.gallery-section + .gallery-section {
+    border-top:1px solid #d9cbb8;
+}
+
+.section-description {
+    max-width:850px;
+    font-size:14px;
+    line-height:1.9;
+    color:#806e60;
+    margin-bottom:35px;
+}
+
+.gallery {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:28px;
+}
+
+figure {
+    margin:0;
+}
+
+figure img {
+    width:100%;
+    display:block;
+    cursor:zoom-in;
+}
+
+figcaption {
+    font-size:11px;
+    letter-spacing:1px;
+    padding:14px 0;
+    color:#806e60;
+}
+
+video {
+    width:100%;
+    max-height:75vh;
+    object-fit:contain;
+    display:block;
+    background:#241812;
+}
+
+.lightbox {
+    display:none;
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.94);
+    z-index:1000;
+    align-items:center;
+    justify-content:center;
+    padding:25px;
+}
+
+.lightbox.active {
+    display:flex;
+}
+
+.lightbox img {
+    max-width:95vw;
+    max-height:90vh;
+    object-fit:contain;
+}
+
+.close {
+    position:absolute;
+    top:20px;
+    right:30px;
+    color:white;
+    font-size:40px;
+    cursor:pointer;
+    background:none;
+    border:none;
+}
+
+.back {
+    text-align:center;
+    padding:50px 20px;
+}
+
+.back a {
+    display:inline-block;
+    padding:16px 30px;
+    background:#241812;
+    color:#f3eee5;
+    text-decoration:none;
+    font-size:11px;
+    letter-spacing:2px;
+}
+
+footer {
+    background:#241812;
+    color:#b99662;
+    text-align:center;
+    padding:35px 20px;
+    font-size:11px;
+    letter-spacing:2px;
+}
+
+@media(max-width:700px) {
+    header img {
+        width:120px;
+    }
+
+    header a {
+        font-size:9px;
+    }
+
+    .hero {
+        min-height:55vh;
+    }
+
+    .gallery {
+        grid-template-columns:1fr;
+    }
+
+    .details {
+        grid-template-columns:1fr;
+    }
+
+    .intro {
+        padding:45px 6%;
+    }
+
+    .gallery-section {
+        padding:40px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="index.html">
+        <img src="shirora-logo.png" alt="SHIRORA">
+    </a>
+    <a href="index.html#projeler">TÜM PROJELER</a>
+</header>
+
+<section class="hero">
+    <div>
+        <div class="eyebrow">OTEL & KONAKLAMA MİMARİSİ</div>
+        <h1>SHIRORA Boutique Hotel</h1>
+        <p>AKDENİZ RUHUNUN ZAMANSIZ ZARAFETİ</p>
+    </div>
+</section>
+
+<section class="intro">
+
+    <div class="eyebrow">PROJE HAKKINDA</div>
+
+    <h2>Konaklamanın Ötesinde Bir Deneyim</h2>
+
+    <p>
+        SHIRORA Boutique Hotel, Akdeniz mimarisinden ilham
+        alan, doğayla bütünleşen ve zamansız lüks anlayışını
+        yansıtan özgün bir butik otel konseptidir.
+        Doğal taş yüzeyler, sıcak renkler, geniş teraslar,
+        deniz manzaraları ve özenle tasarlanan yaşam
+        alanlarıyla bütüncül bir konaklama deneyimi
+        kurgulanmıştır.
+        Misafir odalarından spa alanlarına, restoranlardan
+        operasyon birimlerine kadar otelin farklı
+        işlevleri mimari görselleştirme ve sinematik
+        anlatım yoluyla sunulmuştur.
+    </p>
+
+    <div class="details">
+
+        <div class="detail">
+            <small>PROJE TÜRÜ</small>
+            <strong>Butik Otel Konsepti</strong>
+        </div>
+
+        <div class="detail">
+            <small>ÇALIŞMA ALANI</small>
+            <strong>Mimari Görselleştirme</strong>
+        </div>
+
+        <div class="detail">
+            <small>PROJE NİTELİĞİ</small>
+            <strong>Özgün Stüdyo Projesi</strong>
+        </div>
+
+    </div>
+
+</section>
+
+<nav class="section-nav" aria-label="Proje bölümleri">
+    <a href="#film">PROJE FİLMİ</a>
+    <a href="#dis-mimari">DIŞ MİMARİ</a>
+    <a href="#ortak-alanlar">ORTAK ALANLAR</a>
+    <a href="#konaklama">KONAKLAMA</a>
+    <a href="#wellness">SPA & WELLNESS</a>
+    <a href="#operasyon">OPERASYON ALANLARI</a>
+</nav>
+
+<section class="gallery-section" id="film">
+
+    <div class="eyebrow">SİNEMATİK PROJE FİLMİ</div>
+
+    <h2>SHIRORA Boutique Hotel — A Mediterranean Escape</h2>
+
+    <video controls playsinline preload="none"
+        poster="assets/hotel-kapak.png">
+        <source src="assets/hotel-video.mp4" type="video/mp4">
+    </video>
+
+</section>
+
+<section class="gallery-section" id="dis-mimari">
+
+    <div class="eyebrow">01 / DIŞ MİMARİ</div>
+
+    <h2>Akdeniz ile Bütünleşen Mimari</h2>
+
+    <p class="section-description">
+        Akdeniz esintili mimari karakter, açık yaşam
+        alanları, peyzaj düzenlemeleri ve denizle
+        bütünleşen havuz teraslarıyla sakin ve
+        ayrıcalıklı bir tatil atmosferi.
+    </p>
+
+    <div class="gallery">
+
+        <figure>
+            <img src="assets/hotel-kapak.png" alt="Butik otel genel görünümü" loading="lazy">
+            <figcaption>Genel Mimari Görünüm</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-giris.png" alt="Otel ana girişi" loading="lazy">
+            <figcaption>Otel Ana Girişi</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-otopark.png" alt="Otel otoparkı" loading="lazy">
+            <figcaption>Otopark ve Karşılama Alanı</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-havuz.png" alt="Açık yüzme havuzu" loading="lazy">
+            <figcaption>Açık Yüzme Havuzu</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-sonsuzluk-havuzu.png" alt="Sonsuzluk havuzu" loading="lazy">
+            <figcaption>Sonsuzluk Havuzu</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-havuz-teras.png" alt="Havuz terası" loading="lazy">
+            <figcaption>Gün Batımında Havuz Terası</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-teras.png" alt="Akdeniz terası" loading="lazy">
+            <figcaption>Akdeniz Terası</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-aksam-teras.png" alt="Akşam terası" loading="lazy">
+            <figcaption>Akşam Atmosferi</figcaption>
+        </figure>
+
+    </div>
+
+</section>
+
+<section class="gallery-section" id="ortak-alanlar">
+
+    <div class="eyebrow">02 / ORTAK ALANLAR</div>
+
+    <h2>Misafirperverliğin Zarif Yorumu</h2>
+
+    <p class="section-description">
+        Karşılama alanlarından gastronomi deneyimine
+        uzanan, sıcak malzemeler ve doğal ışıkla
+        şekillenen sosyal mekânlar.
+    </p>
+
+    <div class="gallery">
+
+        <figure>
+            <img src="assets/hotel-resepsiyon.png" alt="Otel resepsiyonu" loading="lazy">
+            <figcaption>Resepsiyon ve Karşılama</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-lobi.png" alt="Otel lobisi" loading="lazy">
+            <figcaption>Lobi ve Dinlenme Alanı</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-restoran.png" alt="Otel restoranı" loading="lazy">
+            <figcaption>Restoran</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-acik-bufe.png" alt="Açık büfe alanı" loading="lazy">
+            <figcaption>Açık Büfe</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-koridor.png" alt="Otel koridoru" loading="lazy">
+            <figcaption>Koridor ve Geçiş Alanları</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-kahvalti.png" alt="Kahvaltı deneyimi" loading="lazy">
+            <figcaption>Romantik Kahvaltı Deneyimi</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-altin-saat.png" alt="Otelde gün batımı atmosferi" loading="lazy">
+            <figcaption>Altın Saat Atmosferi</figcaption>
+        </figure>
+
+    </div>
+
+</section>
+
+<section class="gallery-section" id="konaklama">
+
+    <div class="eyebrow">03 / KONAKLAMA</div>
+
+    <h2>Konforun En Zarif Hali</h2>
+
+    <p class="section-description">
+        Standart odalardan deniz manzaralı süitlere
+        kadar farklı konaklama seçenekleri; doğal
+        dokular, sakin renkler ve kişiselleştirilmiş
+        yaşam alanlarıyla tasarlanmıştır.
+    </p>
+
+    <div class="gallery">
+
+        <figure>
+            <img src="assets/hotel-standart-oda.png" alt="Standart otel odası" loading="lazy">
+            <figcaption>Standart Oda</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-standart-banyo.png" alt="Standart oda banyosu" loading="lazy">
+            <figcaption>Standart Oda Banyosu</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-deluxe-oda.png" alt="Deluxe otel odası" loading="lazy">
+            <figcaption>Deluxe Oda</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-deluxe-banyo.png" alt="Deluxe oda banyosu" loading="lazy">
+            <figcaption>Deluxe Oda Banyosu</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-suit.png" alt="Lüks otel süiti" loading="lazy">
+            <figcaption>Lüks Süit</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-suit-banyo.png" alt="Süit banyosu" loading="lazy">
+            <figcaption>Süit Banyosu</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-manzarali-suit.png" alt="Deniz manzaralı süit" loading="lazy">
+            <figcaption>Akdeniz Manzaralı Süit</figcaption>
+        </figure>
+
+    </div>
+
+</section>
+
+<section class="gallery-section" id="wellness">
+
+    <div class="eyebrow">04 / SPA & WELLNESS</div>
+
+    <h2>Huzurun Mimariyle Buluşması</h2>
+
+    <p class="section-description">
+        Otel misafirlerine özel olarak kurgulanan
+        spa ve wellness alanları, dinlenme ve
+        yenilenme deneyimini doğal malzemeler,
+        yumuşak ışık ve dingin atmosferlerle
+        bütünleştirir.
+    </p>
+
+    <div class="gallery">
+
+        <figure>
+            <img src="assets/hotel-spa-salon.png" alt="Spa salonu" loading="lazy">
+            <figcaption>Spa Salonu</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-spa-alani.png" alt="Spa dinlenme alanı" loading="lazy">
+            <figcaption>Spa ve Dinlenme Alanı</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-kapali-havuz.png" alt="Kapalı spa havuzu" loading="lazy">
+            <figcaption>Kapalı Spa Havuzu</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-sauna.png" alt="Sauna ve spa koridoru" loading="lazy">
+            <figcaption>Sauna ve Spa Geçiş Alanı</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-buhar-banyosu.png" alt="Buhar banyosu" loading="lazy">
+            <figcaption>Buhar Banyosu</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-hamam.png" alt="Türk hamamı" loading="lazy">
+            <figcaption>Türk Hamamı</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-masaj.png" alt="Spa masaj alanı" loading="lazy">
+            <figcaption>Masaj ve Bakım Deneyimi</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-spa.png" alt="Spa atmosferi" loading="lazy">
+            <figcaption>Spa Atmosferi</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-fitness.png" alt="Fitness salonu" loading="lazy">
+            <figcaption>Fitness Salonu</figcaption>
+        </figure>
+
+    </div>
+
+</section>
+
+<section class="gallery-section" id="operasyon">
+
+    <div class="eyebrow">05 / OPERASYON ALANLARI</div>
+
+    <h2>Görünmeyen Detayların Önemi</h2>
+
+    <p class="section-description">
+        Otel mimarisi yalnızca misafirlerin deneyimlediği
+        alanlardan ibaret değildir. Profesyonel mutfak
+        ve çamaşırhane gibi hizmet birimleri de otelin
+        bütüncül konsepti kapsamında görselleştirilmiştir.
+    </p>
+
+    <div class="gallery">
+
+        <figure>
+            <img src="assets/hotel-mutfak.png" alt="Profesyonel otel mutfağı" loading="lazy">
+            <figcaption>Profesyonel Mutfak</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/hotel-camasirhane.png" alt="Otel çamaşırhanesi" loading="lazy">
+            <figcaption>Çamaşırhane ve Hizmet Alanı</figcaption>
+        </figure>
+
+    </div>
+
+</section>
+
+<section class="intro">
+
+    <div class="eyebrow">SHIRORA CREATIVE VISUAL STUDIO</div>
+
+    <h2>Hayal Edilen Mekânları Görünür Kılıyoruz</h2>
+
+    <p>
+        SHIRORA Boutique Hotel, SHIRORA Creative Visual
+        Studio tarafından hazırlanan özgün, yapay zekâ
+        destekli bir mimari konsept ve görselleştirme
+        projesidir. Gerçek bir otel işletmesini veya
+        teknik uygulama projesini temsil etmemektedir.
+        Mimari atmosfer, mekânsal deneyim ve sinematik
+        sunum olanaklarını sergilemek amacıyla
+        geliştirilmiştir.
+    </p>
+
+</section>
+
+<div class="back">
+    <a href="index.html#projeler">TÜM PROJELERE DÖN</a>
+</div>
+
+<footer>
+    © 2026 SHIRORA | CREATIVE VISUAL STUDIO
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Büyük görsel" aria-modal="true">
+    <button class="close" aria-label="Kapat">&times;</button>
+    <img id="lightbox-image" alt="">
+</div>
+
+<script>
+
+const lightbox = document.getElementById('lightbox');
+const lightboxImage = document.getElementById('lightbox-image');
+
+document.querySelectorAll('.gallery img').forEach(img => {
+    img.addEventListener('click', () => {
+        lightboxImage.src = img.src;
+        lightboxImage.alt = img.alt;
+        lightbox.classList.add('active');
+        document.body.style.overflow = 'hidden';
+    });
+});
+
+function closeLightbox() {
+    lightbox.classList.remove('active');
+    document.body.style.overflow = '';
+}
+
+lightbox.addEventListener('click', closeLightbox);
+
+document.addEventListener('keydown', event => {
+    if(event.key === 'Escape') {
+        closeLightbox();
+    }
+});
+
+</script>
+
+</body>
+</html>
