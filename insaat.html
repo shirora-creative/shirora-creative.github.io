@@ -1,0 +1,483 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Temelden Zirveye | SHIRORA Creative Visual Studio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body {
+    background:#f3eee5;
+    color:#241812;
+    font-family:'Montserrat',sans-serif;
+}
+
+header {
+    background:#241812;
+    padding:18px 7%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+header img {
+    width:160px;
+}
+
+header a {
+    color:#f3eee5;
+    text-decoration:none;
+    font-size:11px;
+    letter-spacing:2px;
+}
+
+.hero {
+    position:relative;
+    min-height:65vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    background:linear-gradient(rgba(36,24,18,.25),rgba(36,24,18,.65)),url('assets/insaat-kapak.png') center/cover;
+    color:white;
+    padding:50px 20px;
+}
+
+.eyebrow {
+    font-size:11px;
+    letter-spacing:4px;
+    color:#b99662;
+    margin-bottom:15px;
+}
+
+h1,h2,h3 {
+    font-family:'Cormorant Garamond',serif;
+    font-weight:500;
+}
+
+h1 {
+    font-size:clamp(45px,7vw,95px);
+}
+
+h2 {
+    font-size:clamp(32px,4vw,52px);
+    margin-bottom:30px;
+}
+
+.hero p {
+    margin-top:15px;
+    letter-spacing:3px;
+    font-size:12px;
+}
+
+.intro {
+    max-width:1100px;
+    margin:auto;
+    padding:75px 6%;
+    text-align:center;
+}
+
+.intro p {
+    font-size:15px;
+    line-height:1.9;
+}
+
+.details {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+.detail {
+    border-top:1px solid #b99662;
+    padding-top:20px;
+}
+
+.detail small {
+    display:block;
+    color:#8d7357;
+    letter-spacing:2px;
+    font-size:10px;
+    margin-bottom:10px;
+}
+
+.detail strong {
+    font-family:'Cormorant Garamond',serif;
+    font-size:25px;
+    font-weight:600;
+}
+
+.gallery-section {
+    max-width:1400px;
+    margin:auto;
+    padding:50px 6%;
+}
+
+.gallery {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:30px;
+}
+
+figure {
+    background:#faf7f1;
+    overflow:hidden;
+}
+
+figure img {
+    width:100%;
+    display:block;
+    cursor:zoom-in;
+}
+
+figcaption {
+    padding:22px;
+}
+
+.stage-number {
+    display:block;
+    color:#a88756;
+    font-size:11px;
+    letter-spacing:3px;
+    margin-bottom:10px;
+}
+
+figcaption h3 {
+    font-size:28px;
+    margin-bottom:8px;
+}
+
+figcaption p {
+    font-size:12px;
+    color:#806e60;
+    line-height:1.7;
+}
+
+video {
+    width:100%;
+    max-height:75vh;
+    object-fit:contain;
+    display:block;
+    background:#241812;
+}
+
+.final-image {
+    width:100%;
+    display:block;
+    cursor:zoom-in;
+}
+
+.lightbox {
+    display:none;
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.94);
+    z-index:1000;
+    align-items:center;
+    justify-content:center;
+    padding:25px;
+}
+
+.lightbox.active {
+    display:flex;
+}
+
+.lightbox img {
+    max-width:95vw;
+    max-height:90vh;
+    object-fit:contain;
+}
+
+.close {
+    position:absolute;
+    top:20px;
+    right:30px;
+    color:white;
+    font-size:40px;
+    cursor:pointer;
+    background:none;
+    border:none;
+}
+
+.back {
+    text-align:center;
+    padding:50px 20px;
+}
+
+.back a {
+    display:inline-block;
+    padding:16px 30px;
+    background:#241812;
+    color:#f3eee5;
+    text-decoration:none;
+    font-size:11px;
+    letter-spacing:2px;
+}
+
+footer {
+    background:#241812;
+    color:#b99662;
+    text-align:center;
+    padding:35px 20px;
+    font-size:11px;
+    letter-spacing:2px;
+}
+
+@media(max-width:700px) {
+    header img {
+        width:120px;
+    }
+
+    header a {
+        font-size:9px;
+    }
+
+    .hero {
+        min-height:55vh;
+    }
+
+    .gallery {
+        grid-template-columns:1fr;
+    }
+
+    .details {
+        grid-template-columns:1fr;
+    }
+
+    .intro {
+        padding:45px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="index.html">
+        <img src="shirora-logo.png" alt="SHIRORA">
+    </a>
+    <a href="index.html#projeler">TÜM PROJELER</a>
+</header>
+
+<section class="hero">
+    <div>
+        <div class="eyebrow">MİMARİ GÖRSELLEŞTİRME & ANİMASYON</div>
+        <h1>Temelden Zirveye</h1>
+        <p>BİR MİMARİ PROJENİN DOĞUŞU</p>
+    </div>
+</section>
+
+<section class="intro">
+
+    <div class="eyebrow">PROJE HAKKINDA</div>
+
+    <h2>Bir Hayalin İnşa Edilişi</h2>
+
+    <p>
+        Temelden Zirveye, boş bir arsadan tamamlanmış bir
+        yaşam merkezine uzanan dönüşümü konu alan özgün
+        bir mimari görselleştirme ve animasyon projesidir.
+        Zemin katında ticari alanlar, üst katlarında modern
+        konutlar bulunan sekiz katlı yapı; geniş balkonları,
+        zarif cephe tasarımı ve çağdaş mimari karakteriyle
+        kurgulanmıştır. İnşaatın farklı aşamaları sinematik
+        bir zaman akışı içerisinde görselleştirilmiştir.
+    </p>
+
+    <div class="details">
+
+        <div class="detail">
+            <small>PROJE TÜRÜ</small>
+            <strong>Karma Kullanımlı Yapı</strong>
+        </div>
+
+        <div class="detail">
+            <small>YAPI KONSEPTİ</small>
+            <strong>8 Kat / 14 Daire</strong>
+        </div>
+
+        <div class="detail">
+            <small>ÇALIŞMA ALANI</small>
+            <strong>İnşaat Animasyonu</strong>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="gallery-section">
+
+    <div class="eyebrow">PROJE FİLMİ</div>
+
+    <h2>Temelden Zirveye — İnşaat Timelapse</h2>
+
+    <video controls playsinline preload="none"
+        poster="assets/insaat-kapak.png">
+        <source src="assets/insaat-video.mp4" type="video/mp4">
+    </video>
+
+</section>
+
+<section class="gallery-section">
+
+    <div class="eyebrow">MİMARİ DÖNÜŞÜM</div>
+
+    <h2>Adım Adım İnşaat Süreci</h2>
+
+    <div class="gallery">
+
+        <figure>
+            <img src="assets/insaat-01.png" alt="Boş arsa" loading="lazy">
+            <figcaption>
+                <span class="stage-number">AŞAMA 01</span>
+                <h3>Başlangıç</h3>
+                <p>Yapının inşa edileceği alanın ilk görünümü.</p>
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/insaat-02.png" alt="Kazı çalışmaları" loading="lazy">
+            <figcaption>
+                <span class="stage-number">AŞAMA 02</span>
+                <h3>Kazı Çalışmaları</h3>
+                <p>İnşaat alanının temel uygulaması için hazırlanması.</p>
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/insaat-03.png" alt="Temel inşaatı" loading="lazy">
+            <figcaption>
+                <span class="stage-number">AŞAMA 03</span>
+                <h3>Temel İnşaatı</h3>
+                <p>Yapının temel sisteminin görsel olarak oluşturulması.</p>
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/insaat-04.png" alt="Taşıyıcı sistem" loading="lazy">
+            <figcaption>
+                <span class="stage-number">AŞAMA 04</span>
+                <h3>Yapının Yükselişi</h3>
+                <p>Taşıyıcı sistemin ve ilk katların şekillenmesi.</p>
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/insaat-05.png" alt="Kaba inşaat" loading="lazy">
+            <figcaption>
+                <span class="stage-number">AŞAMA 05</span>
+                <h3>Kaba İnşaat</h3>
+                <p>Yapının katlarının ve genel mimari formunun belirginleşmesi.</p>
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/insaat-06.png" alt="Cephe inşaatı" loading="lazy">
+            <figcaption>
+                <span class="stage-number">AŞAMA 06</span>
+                <h3>Cephe Çalışmaları</h3>
+                <p>Dış duvarların ve mimari cephe detaylarının şekillenmesi.</p>
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/insaat-07.png" alt="Son inşaat aşaması" loading="lazy">
+            <figcaption>
+                <span class="stage-number">AŞAMA 07</span>
+                <h3>Son Dokunuşlar</h3>
+                <p>Yapının tamamlanmış mimari görünümüne yaklaşması.</p>
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/insaat-08.png" alt="Tamamlanmış yapı" loading="lazy">
+            <figcaption>
+                <span class="stage-number">AŞAMA 08</span>
+                <h3>Yeni Bir Yaşam</h3>
+                <p>Tamamlanan yapının aydınlatma ve çevre düzenlemesiyle sunulması.</p>
+            </figcaption>
+        </figure>
+
+    </div>
+
+</section>
+
+<section class="gallery-section">
+
+    <div class="eyebrow">FİNAL GÖRSELLEŞTİRME</div>
+
+    <h2>Hayalden Mimariye</h2>
+
+    <img class="final-image"
+        src="assets/insaat-kapak.png"
+        alt="Tamamlanmış modern yaşam merkezi"
+        loading="lazy">
+
+</section>
+
+<section class="intro">
+
+    <div class="eyebrow">SHIRORA CREATIVE VISUAL STUDIO</div>
+
+    <h2>Geleceği Görselleştiriyoruz</h2>
+
+    <p>
+        Bu çalışma, SHIRORA tarafından hazırlanan özgün,
+        yapay zekâ destekli bir mimari konsept ve görsel
+        animasyon projesidir. Gerçek bir şantiye kaydı veya
+        teknik uygulama projesi değildir.
+    </p>
+
+</section>
+
+<div class="back">
+    <a href="index.html#projeler">TÜM PROJELERE DÖN</a>
+</div>
+
+<footer>
+    © 2026 SHIRORA | CREATIVE VISUAL STUDIO
+</footer>
+
+<div class="lightbox" id="lightbox">
+    <button class="close" aria-label="Kapat">&times;</button>
+    <img id="lightbox-image" alt="">
+</div>
+
+<script>
+
+const lightbox = document.getElementById('lightbox');
+const lightboxImage = document.getElementById('lightbox-image');
+
+document.querySelectorAll('.gallery img, .final-image').forEach(img => {
+    img.addEventListener('click', () => {
+        lightboxImage.src = img.src;
+        lightboxImage.alt = img.alt;
+        lightbox.classList.add('active');
+    });
+});
+
+lightbox.addEventListener('click', () => {
+    lightbox.classList.remove('active');
+});
+
+document.addEventListener('keydown', event => {
+    if(event.key === 'Escape') {
+        lightbox.classList.remove('active');
+    }
+});
+
+</script>
+
+</body>
+</html>
