@@ -1,0 +1,391 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SHIRORA Residence | SHIRORA Creative Visual Studio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #f3eee5;
+    color: #241812;
+    font-family: 'Montserrat', sans-serif;
+}
+
+header {
+    background: #241812;
+    padding: 18px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header img {
+    width: 160px;
+}
+
+header a {
+    color: #f3eee5;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.hero {
+    position: relative;
+    min-height: 65vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background:
+        linear-gradient(rgba(36,24,18,.25), rgba(36,24,18,.65)),
+        url('assets/shirora-residence-kapak.png.png') center/cover;
+    color: white;
+    padding: 50px 20px;
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #b99662;
+    margin-bottom: 15px;
+}
+
+h1, h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+}
+
+h1 {
+    font-size: clamp(45px, 7vw, 95px);
+}
+
+h2 {
+    font-size: clamp(32px, 4vw, 52px);
+    margin-bottom: 30px;
+}
+
+.hero p {
+    margin-top: 15px;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.intro {
+    max-width: 1100px;
+    margin: auto;
+    padding: 75px 6%;
+    text-align: center;
+}
+
+.intro p {
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.detail {
+    border-top: 1px solid #b99662;
+    padding-top: 20px;
+}
+
+.detail small {
+    display: block;
+    color: #8d7357;
+    letter-spacing: 2px;
+    font-size: 10px;
+    margin-bottom: 10px;
+}
+
+.detail strong {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.gallery-section {
+    max-width: 1400px;
+    margin: auto;
+    padding: 50px 6%;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+}
+
+figure img {
+    width: 100%;
+    display: block;
+    cursor: zoom-in;
+}
+
+figcaption {
+    font-size: 11px;
+    letter-spacing: 1px;
+    padding: 14px 0;
+    color: #806e60;
+}
+
+video {
+    width: 100%;
+    max-height: 75vh;
+    object-fit: contain;
+    display: block;
+    background: #241812;
+}
+
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.94);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+.lightbox img {
+    max-width: 95vw;
+    max-height: 90vh;
+    object-fit: contain;
+}
+
+.close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+    background: none;
+    border: none;
+}
+
+.back {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.back a {
+    display: inline-block;
+    padding: 16px 30px;
+    background: #241812;
+    color: #f3eee5;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+footer {
+    background: #241812;
+    color: #b99662;
+    text-align: center;
+    padding: 35px 20px;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+@media(max-width: 700px) {
+    header img {
+        width: 120px;
+    }
+
+    header a {
+        font-size: 9px;
+    }
+
+    .hero {
+        min-height: 55vh;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .details {
+        grid-template-columns: 1fr;
+    }
+
+    .intro {
+        padding: 45px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="index.html">
+        <img src="shirora-logo.png" alt="SHIRORA">
+    </a>
+    <a href="index.html#projeler">TÜM PROJELER</a>
+</header>
+
+<section class="hero">
+    <div>
+        <div class="eyebrow">MİMARİ GÖRSELLEŞTİRME</div>
+        <h1>SHIRORA Residence</h1>
+        <p>MODERN VİLLA KONSEPTİ</p>
+    </div>
+</section>
+
+<section class="intro">
+
+    <div class="eyebrow">PROJE HAKKINDA</div>
+
+    <h2>Yaşamın Zarif Bir Yorumu</h2>
+
+    <p>
+        SHIRORA Residence, modern mimarinin zamansız
+        zarafetle buluştuğu özgün bir villa konseptidir.
+        Doğal malzemeler, geniş cam yüzeyler, sıcak
+        aydınlatma ve iç-dış mekân bütünlüğü ile
+        ayrıcalıklı bir yaşam atmosferi tasarlanmıştır.
+        Peyzaj, yüzme havuzu ve özenle kurgulanan
+        iç mekânlar, sinematik bir görsel anlatımla
+        bir araya getirilmiştir.
+    </p>
+
+    <div class="details">
+        <div class="detail">
+            <small>PROJE TÜRÜ</small>
+            <strong>Konsept Villa</strong>
+        </div>
+
+        <div class="detail">
+            <small>ÇALIŞMA ALANI</small>
+            <strong>Mimari Görselleştirme</strong>
+        </div>
+
+        <div class="detail">
+            <small>PROJE NİTELİĞİ</small>
+            <strong>Özgün Stüdyo Projesi</strong>
+        </div>
+    </div>
+
+</section>
+
+<section class="gallery-section">
+
+    <div class="eyebrow">PROJE FİLMİ</div>
+    <h2>SHIRORA Residence Tanıtım Filmi</h2>
+
+    <video controls playsinline preload="none"
+        poster="assets/shirora-residence-kapak.png.png">
+        <source src="assets/residence-video.mp4" type="video/mp4">
+    </video>
+
+</section>
+
+<section class="gallery-section">
+
+    <div class="eyebrow">PROJE GALERİSİ</div>
+    <h2>Mekânın Görsel Hikâyesi</h2>
+
+    <div class="gallery">
+
+        <figure>
+            <img src="assets/residence-dis-01.png" alt="Dış mimari perspektif" loading="lazy">
+            <figcaption>Dış Mimari Perspektif</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/residence-dis-02.png" alt="Villa ve havuz" loading="lazy">
+            <figcaption>Villa ve Havuz Perspektifi</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/residence-02.png" alt="Yaşam alanı" loading="lazy">
+            <figcaption>Yaşam Alanı</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/residence-03.png" alt="İç mekân geçişi" loading="lazy">
+            <figcaption>İç Mekân Geçişi</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/residence-04.png" alt="Mutfak ve yemek alanı" loading="lazy">
+            <figcaption>Mutfak ve Yemek Alanı</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/residence-05.png" alt="Ebeveyn yatak odası" loading="lazy">
+            <figcaption>Ebeveyn Yatak Odası</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/residence-06.png" alt="Ebeveyn banyosu" loading="lazy">
+            <figcaption>Ebeveyn Banyosu</figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets/residence-07.png" alt="Veranda ve peyzaj" loading="lazy">
+            <figcaption>Veranda ve Peyzaj</figcaption>
+        </figure>
+
+    </div>
+</section>
+
+<div class="back">
+    <a href="index.html#projeler">TÜM PROJELERE DÖN</a>
+</div>
+
+<footer>
+    © 2026 SHIRORA | CREATIVE VISUAL STUDIO
+</footer>
+
+<div class="lightbox" id="lightbox">
+    <button class="close" aria-label="Kapat">&times;</button>
+    <img id="lightbox-image" alt="">
+</div>
+
+<script>
+const lightbox = document.getElementById('lightbox');
+const lightboxImage = document.getElementById('lightbox-image');
+
+document.querySelectorAll('.gallery img').forEach(img => {
+    img.addEventListener('click', () => {
+        lightboxImage.src = img.src;
+        lightboxImage.alt = img.alt;
+        lightbox.classList.add('active');
+    });
+});
+
+lightbox.addEventListener('click', () => {
+    lightbox.classList.remove('active');
+});
+
+document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+        lightbox.classList.remove('active');
+    }
+});
+</script>
+
+</body>
+</html>
