@@ -663,6 +663,221 @@ footer span { color: var(--gold); }
     Instagram Üzerinden İletişim
   </a>
 </section>
+  
+<section id="sss" style="background:#f3eee5;color:#241812;padding:80px 7%;">
+
+<div style="max-width:900px;margin:auto;">
+
+    <div style="text-align:center;margin-bottom:40px;">
+        <p style="color:#92734a;font-size:11px;letter-spacing:3px;">
+            SHIRORA | BİLGİ
+        </p>
+        <h2 style="font-family:'Cormorant Garamond',serif;font-size:44px;margin:15px 0;">
+            Sıkça Sorulan Sorular
+        </h2>
+        <p>Hizmetlerimiz hakkında merak ettikleriniz.</p>
+    </div>
+
+    <style>
+        #sss details {
+            border-bottom:1px solid #c9b79e;
+            padding:22px 0;
+        }
+
+        #sss summary {
+            cursor:pointer;
+            list-style:none;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:15px;
+            font-size:15px;
+            font-weight:500;
+        }
+
+        #sss summary::-webkit-details-marker {
+            display:none;
+        }
+
+        #sss summary::after {
+            content:"+";
+            color:#92734a;
+            font-size:25px;
+        }
+
+        #sss details[open] summary::after {
+            content:"−";
+        }
+
+        #sss details p {
+            font-size:14px;
+            line-height:1.9;
+            margin-top:15px;
+        }
+
+        #sss input,
+        #sss textarea {
+            width:100%;
+            padding:16px;
+            margin:8px 0 20px;
+            border:1px solid #c9b79e;
+            background:#fffdf9;
+            color:#241812;
+            font-family:inherit;
+            font-size:14px;
+            box-sizing:border-box;
+        }
+
+        #sss textarea {
+            min-height:140px;
+            resize:vertical;
+        }
+
+        #sss button {
+            width:100%;
+            padding:18px;
+            background:#241812;
+            color:#e0c49a;
+            border:1px solid #b99662;
+            font-family:inherit;
+            font-size:12px;
+            letter-spacing:2px;
+            cursor:pointer;
+            transition:.3s;
+        }
+
+        #sss button:hover {
+            background:#92734a;
+            color:white;
+        }
+
+        #sss button:disabled {
+            opacity:.6;
+            cursor:wait;
+        }
+    </style>
+
+    <details>
+        <summary>Hangi hizmetleri sunuyorsunuz?</summary>
+        <p>Mimari dış ve iç mekân görselleştirme, mimari animasyon, moda ve güzellik kampanyaları, ürün reklamları ve sinematik tanıtım filmleri hazırlıyoruz.</p>
+    </details>
+
+    <details>
+        <summary>Proje fiyatları nasıl belirleniyor?</summary>
+        <p>Her proje; kapsamı, görsel sayısı, video süresi ve prodüksiyon ihtiyaçlarına göre özel olarak fiyatlandırılır. Size özel teklif almak için bizimle iletişime geçebilirsiniz.</p>
+    </details>
+
+    <details>
+        <summary>Teslim süresi ne kadar?</summary>
+        <p>Teslim süresi projenin kapsamına ve detaylarına göre değişmektedir. Proje başlangıcında tahmini teslim takvimi belirlenir.</p>
+    </details>
+
+    <details>
+        <summary>Çalışma süreci nasıl ilerliyor?</summary>
+        <p>İhtiyaçlarınızı ve beklentilerinizi değerlendirerek konsept oluşturuyoruz. Ardından görsel üretim, değerlendirme, gerekli düzenlemeler ve final teslim aşamalarıyla ilerliyoruz.</p>
+    </details>
+
+    <details>
+        <summary>Revizyon hakkımız var mı?</summary>
+        <p>Revizyon kapsamı ve sayısı, projenin ihtiyaçlarına göre teklif aşamasında karşılıklı olarak belirlenir.</p>
+    </details>
+
+    <details>
+        <summary>Yurt dışından proje kabul ediyor musunuz?</summary>
+        <p>Çalışma sürecimiz dijital olarak yürütülebildiği için farklı şehir ve ülkelerden gelen proje taleplerini değerlendirebiliriz.</p>
+    </details>
+
+    <details>
+        <summary>Nasıl teklif alabilirim?</summary>
+        <p>Aşağıdaki iletişim formunu kullanarak projeniz hakkında bilgi verebilir ve size özel teklif talep edebilirsiniz.</p>
+    </details>
+
+    <div style="margin-top:65px;border:1px solid #c9b79e;padding:35px 6%;">
+
+        <h2 style="font-family:'Cormorant Garamond',serif;font-size:36px;text-align:center;">
+            Aradığınız cevabı bulamadınız mı?
+        </h2>
+
+        <p style="text-align:center;font-size:14px;line-height:1.8;margin:20px 0 30px;">
+            Sorularınızı ve proje taleplerinizi bize iletin.
+        </p>
+
+        <form id="shirora-question-form"
+              action="https://formspree.io/f/mpprdwpz"
+              method="POST">
+
+            <label for="sss-name">Adınız Soyadınız</label>
+            <input id="sss-name" type="text" name="name"
+                   placeholder="Adınız ve soyadınız"
+                   required>
+
+            <label for="sss-email">E-posta Adresiniz</label>
+            <input id="sss-email" type="email" name="email"
+                   placeholder="E-posta adresiniz"
+                   required>
+
+            <label for="sss-message">Sorunuz veya Proje Talebiniz</label>
+            <textarea id="sss-message" name="message"
+                      placeholder="Merak ettiğiniz konuyu yazın..."
+                      required></textarea>
+
+            <p style="font-size:11px;line-height:1.7;margin-bottom:20px;">
+                Paylaştığınız bilgiler, talebinizi değerlendirmek ve sizinle iletişime geçmek amacıyla Formspree aracılığıyla iletilir.
+            </p>
+
+            <button type="submit">MESAJIMI GÖNDER →</button>
+
+            <p id="shirora-form-status"
+               role="status"
+               aria-live="polite"
+               style="margin-top:20px;text-align:center;font-size:14px;">
+            </p>
+
+        </form>
+    </div>
+
+</div>
+
+<script>
+(function(){
+    const form = document.getElementById('shirora-question-form');
+    const status = document.getElementById('shirora-form-status');
+    const button = form.querySelector('button');
+
+    form.addEventListener('submit', async function(e){
+        e.preventDefault();
+        button.disabled = true;
+        status.textContent = 'Mesajınız gönderiliyor...';
+
+        try {
+            const response = await fetch(form.action, {
+                method: 'POST',
+                body: new FormData(form),
+                headers: {
+                    'Accept': 'application/json'
+                }
+            });
+
+            if(response.ok){
+                status.textContent = 'Mesajınız başarıyla gönderildi. İlginiz için teşekkür ederiz.';
+                status.style.color = '#52704a';
+                form.reset();
+            } else {
+                status.textContent = 'Mesaj gönderilemedi. Lütfen tekrar deneyiniz.';
+                status.style.color = '#a33b32';
+            }
+        } catch(error){
+            status.textContent = 'Bağlantı hatası oluştu. Lütfen tekrar deneyiniz.';
+            status.style.color = '#a33b32';
+        } finally {
+            button.disabled = false;
+        }
+    });
+})();
+</script>
+
+</section>
+
 </main>
 
 <footer>
