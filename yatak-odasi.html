@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moonlight Bedroom | SHIRORA</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box}
+body{
+    margin:0;
+    background:#f3eee5;
+    color:#241812;
+    font-family:'Montserrat',sans-serif;
+}
+header{
+    background:#241812;
+    padding:18px 7%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+header img{
+    width:145px;
+}
+header a{
+    color:#d4b47e;
+    text-decoration:none;
+    font-size:11px;
+    letter-spacing:2px;
+}
+.hero{
+    min-height:65vh;
+    background:linear-gradient(rgba(36,24,18,.15),rgba(36,24,18,.65)),url('assets/yatak-odasi-kapak.png') center/cover;
+    display:flex;
+    align-items:flex-end;
+    padding:70px 8%;
+    color:#fff;
+}
+.hero small{
+    color:#e3c38b;
+    letter-spacing:3px;
+}
+h1,h2{
+    font-family:'Cormorant Garamond',serif;
+    font-weight:500;
+}
+h1{
+    font-size:clamp(48px,7vw,90px);
+    margin:12px 0;
+}
+h2{
+    font-size:42px;
+    margin:15px 0 25px;
+}
+section{
+    max-width:1200px;
+    margin:auto;
+    padding:65px 7%;
+}
+.eyebrow{
+    color:#92734a;
+    font-size:11px;
+    letter-spacing:3px;
+}
+p{
+    font-size:14px;
+    line-height:1.9;
+}
+.details{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    margin-top:35px;
+    border-top:1px solid #c9b79e;
+    padding-top:25px;
+}
+.details small{
+    color:#92734a;
+    font-size:10px;
+    letter-spacing:2px;
+}
+video{
+    width:100%;
+    max-height:75vh;
+    object-fit:contain;
+    display:block;
+    background:#241812;
+}
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+.gallery img{
+    width:100%;
+    aspect-ratio:9/16;
+    object-fit:contain;
+    background:#241812;
+    cursor:zoom-in;
+}
+.lightbox{
+    display:none;
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.94);
+    z-index:999;
+    align-items:center;
+    justify-content:center;
+    padding:25px;
+}
+.lightbox img{
+    max-width:95%;
+    max-height:90vh;
+    object-fit:contain;
+}
+.lightbox button{
+    position:absolute;
+    top:15px;
+    right:25px;
+    color:white;
+    background:none;
+    border:none;
+    font-size:40px;
+    cursor:pointer;
+}
+.back{
+    display:inline-block;
+    padding:17px 28px;
+    border:1px solid #b99662;
+    color:#241812;
+    text-decoration:none;
+    font-size:11px;
+    letter-spacing:2px;
+}
+footer{
+    background:#241812;
+    color:#d4b47e;
+    text-align:center;
+    padding:30px;
+    font-size:11px;
+}
+@media(max-width:700px){
+    header img{width:110px}
+    header a{font-size:9px}
+    .hero{min-height:50vh;padding:40px 6%}
+    section{padding:45px 6%}
+    .details{grid-template-columns:1fr}
+    .gallery{grid-template-columns:1fr}
+    h2{font-size:34px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="index.html">
+        <img src="shirora-logo.png" alt="SHIRORA">
+    </a>
+    <a href="index.html#projeler">← PORTFÖYE DÖN</a>
+</header>
+
+<div class="hero">
+    <div>
+        <small>SHIRORA | INTERIOR VISUALIZATION</small>
+        <h1>Moonlight Bedroom</h1>
+        <p>Işığın ve zarafetin buluştuğu bir yaşam alanı.</p>
+    </div>
+</div>
+
+<section>
+    <div class="eyebrow">PROJE HAKKINDA</div>
+    <h2>Ay Işığından İlham Alan Bir Mekân</h2>
+
+    <p>
+        Bordo tonlarının sıcaklığı, ay formundaki etkileyici
+        duvar aydınlatması ve zarif mobilya detaylarıyla
+        şekillenen özgün bir yatak odası konsepti.
+        Boş bir mekânın karakter sahibi bir yaşam alanına
+        dönüşümünü sinematik bir görsel anlatımla sunuyoruz.
+    </p>
+
+    <div class="details">
+        <div>
+            <small>PROJE TÜRÜ</small>
+            <p>İç Mekân Görselleştirme</p>
+        </div>
+        <div>
+            <small>KONSEPT</small>
+            <p>Modern & Zarif</p>
+        </div>
+        <div>
+            <small>HİZMET</small>
+            <p>Konsept Görselleştirme ve Animasyon</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="eyebrow">SİNEMATİK DÖNÜŞÜM</div>
+    <h2>Proje Filmi</h2>
+
+    <video controls playsinline preload="metadata">
+        <source src="assets/yatak-odasi-video.mp4" type="video/mp4">
+    </video>
+</section>
+
+<section>
+    <div class="eyebrow">GÖRSEL PORTFÖY</div>
+    <h2>Proje Galerisi</h2>
+
+    <div class="gallery">
+        <img src="assets/yatak-odasi-d%C3%B6vmeliel.png" alt="Dönüşüm başlangıcı" onclick="openImage(this)">
+        <img src="assets/yatak-odasi-bo%C5%9F.png" alt="Boş yatak odası konsepti" onclick="openImage(this)">
+        <img src="assets/yatak-odasi.png" alt="Moonlight Bedroom tamamlanmış konsept" onclick="openImage(this)">
+    </div>
+</section>
+
+<section style="text-align:center">
+    <a class="back" href="index.html#projeler">← TÜM PROJELER</a>
+</section>
+
+<div class="lightbox" id="lightbox" onclick="closeImage()">
+    <button aria-label="Kapat">×</button>
+    <img id="lightboxImage" alt="Proje görseli">
+</div>
+
+<footer>
+    © 2026 SHIRORA | Creative Visual Studio
+</footer>
+
+<script>
+function openImage(img){
+    document.getElementById('lightboxImage').src=img.src;
+    document.getElementById('lightbox').style.display='flex';
+}
+function closeImage(){
+    document.getElementById('lightbox').style.display='none';
+}
+document.addEventListener('keydown',function(e){
+    if(e.key==='Escape') closeImage();
+});
+</script>
+
+</body>
+</html>
