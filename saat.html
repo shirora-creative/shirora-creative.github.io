@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jaeger-LeCoultre – Reverso | SHIRORA</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #f3eee5;
+    color: #241812;
+    font-family: 'Montserrat', sans-serif;
+}
+
+header {
+    background: #241812;
+    padding: 20px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header img {
+    width: 150px;
+}
+
+header a {
+    color: #d4b582;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.hero {
+    min-height: 65vh;
+    background:
+        linear-gradient(rgba(36,24,18,.15), rgba(36,24,18,.65)),
+        url('assets/saat-kapak.png') center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 65px 8%;
+    color: #fff;
+}
+
+.hero small {
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+
+h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(42px, 6vw, 82px);
+    font-weight: 500;
+    margin-top: 12px;
+}
+
+section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 65px 6%;
+}
+
+h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-weight: 600;
+    margin-bottom: 22px;
+}
+
+p {
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+    border-top: 1px solid #b99662;
+    padding-top: 25px;
+}
+
+.details small {
+    color: #87643b;
+    letter-spacing: 2px;
+    font-size: 11px;
+}
+
+.details p {
+    margin-top: 8px;
+}
+
+video {
+    width: 100%;
+    max-height: 75vh;
+    object-fit: contain;
+    background: #241812;
+    display: block;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.gallery img {
+    width: 100%;
+    aspect-ratio: 9/16;
+    object-fit: contain;
+    background: #241812;
+    cursor: zoom-in;
+    transition: opacity .3s;
+}
+
+.gallery img:hover {
+    opacity: .85;
+}
+
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.94);
+    z-index: 999;
+    align-items: center;
+    justify-content: center;
+    cursor: zoom-out;
+}
+
+.lightbox img {
+    max-width: 92vw;
+    max-height: 90vh;
+    object-fit: contain;
+}
+
+.close {
+    position: absolute;
+    right: 25px;
+    top: 15px;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+}
+
+footer {
+    background: #241812;
+    color: #d4b582;
+    text-align: center;
+    padding: 35px 20px;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+@media(max-width: 768px) {
+    header img {
+        width: 115px;
+    }
+
+    .hero {
+        min-height: 48vh;
+        padding: 35px 6%;
+    }
+
+    .details {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    section {
+        padding: 40px 6%;
+    }
+
+    h2 {
+        font-size: 34px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="index.html">
+        <img src="shirora-logo.png" alt="SHIRORA">
+    </a>
+    <a href="index.html#projeler">← PROJELERE DÖN</a>
+</header>
+
+<div class="hero">
+    <small>Luxury / Watch Campaign</small>
+    <h1>Jaeger-LeCoultre – Reverso</h1>
+</div>
+
+<section>
+    <h2>Zamanın Ötesinde Zarafet</h2>
+
+    <p>
+        Zaman, dönüşüm ve zamansız zarafet kavramlarını
+        bir araya getiren sinematik bir lüks saat reklam
+        konsepti. Reverso'nun ikonik tasarımı, altın
+        yansımalar, sofistike atmosfer ve güçlü bir
+        görsel hikâye ile yeniden yorumlanıyor.
+    </p>
+
+    <div class="details">
+        <div>
+            <small>KATEGORİ</small>
+            <p>Lüks Ürün & Reklam</p>
+        </div>
+
+        <div>
+            <small>KONSEPT</small>
+            <p>Time & Timeless Elegance</p>
+        </div>
+
+        <div>
+            <small>PRODÜKSİYON</small>
+            <p>AI Görselleştirme & Sinematik Film</p>
+        </div>
+    </div>
+
+    <p style="margin-top:25px;font-size:12px;color:#87643b;">
+        SHIRORA tarafından hazırlanan bağımsız
+        konsept portföy çalışmasıdır.
+        Markanın resmî reklam kampanyası değildir.
+    </p>
+</section>
+
+<section>
+    <h2>Proje Filmi</h2>
+
+    <video controls playsinline preload="metadata"
+           poster="assets/saat-kapak.png">
+        <source src="assets/saat-video.mp4" type="video/mp4">
+    </video>
+</section>
+
+<section>
+    <h2>Proje Galerisi</h2>
+
+    <div class="gallery">
+        <img src="assets/saat-01.png" alt="Reverso kampanya görseli 1" onclick="openLightbox(this.src)">
+        <img src="assets/saat-02.png" alt="Reverso kampanya görseli 2" onclick="openLightbox(this.src)">
+        <img src="assets/saat-03.png" alt="Reverso kampanya görseli 3" onclick="openLightbox(this.src)">
+        <img src="assets/saat-04.png" alt="Reverso kampanya görseli 4" onclick="openLightbox(this.src)">
+    </div>
+</section>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <span class="close">&times;</span>
+    <img id="lightboxImage" src="" alt="Büyük görsel">
+</div>
+
+<footer>
+    SHIRORA | CREATIVE VISUAL STUDIO
+</footer>
+
+<script>
+function openLightbox(src) {
+    document.getElementById('lightboxImage').src = src;
+    document.getElementById('lightbox').style.display = 'flex';
+}
+
+function closeLightbox() {
+    document.getElementById('lightbox').style.display = 'none';
+}
+
+document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') closeLightbox();
+});
+</script>
+
+</body>
+</html>
