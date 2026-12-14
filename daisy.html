@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daisy – Marc Jacobs | SHIRORA</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    background: #f3eee5;
+    color: #241812;
+    font-family: 'Montserrat', sans-serif;
+}
+header {
+    background: #241812;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header img {
+    width: 120px;
+}
+header a {
+    color: #e6d5b9;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+.hero {
+    min-height: 65vh;
+    background: linear-gradient(rgba(36,24,18,.08),rgba(36,24,18,.55)),url('assets/daisy-kapak.png') center/cover no-repeat;
+    display: flex;
+    align-items: flex-end;
+    padding: 60px 8%;
+    color: #fff;
+}
+.hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(42px,7vw,85px);
+    font-weight: 500;
+    margin: 10px 0;
+}
+.hero small {
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 65px 6%;
+}
+h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-weight: 500;
+    margin: 0 0 25px;
+}
+p {
+    font-size: 14px;
+    line-height: 1.9;
+}
+.details {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+    border-top: 1px solid #b99662;
+    border-bottom: 1px solid #b99662;
+    padding: 25px 0;
+    margin-top: 35px;
+}
+.details small {
+    color: #927044;
+    letter-spacing: 2px;
+    font-size: 11px;
+}
+.details p {
+    margin-bottom: 0;
+}
+video {
+    width: 100%;
+    max-height: 75vh;
+    object-fit: contain;
+    display: block;
+    background: #241812;
+}
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+}
+.gallery img {
+    width: 100%;
+    aspect-ratio: 9/16;
+    object-fit: contain;
+    background: #e8dfd1;
+    cursor: zoom-in;
+    display: block;
+}
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.93);
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+    cursor: zoom-out;
+}
+.lightbox img {
+    max-width: 94%;
+    max-height: 90vh;
+    object-fit: contain;
+}
+footer {
+    background: #241812;
+    color: #d4b784;
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+footer a {
+    color: #e6d5b9;
+    text-decoration: none;
+}
+@media(max-width:600px) {
+    .hero {
+        min-height: 45vh;
+        padding: 30px 6%;
+    }
+    .details {
+        grid-template-columns: 1fr;
+    }
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+    section {
+        padding: 40px 6%;
+    }
+    h2 {
+        font-size: 34px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="index.html">
+        <img src="shirora-logo.png" alt="SHIRORA">
+    </a>
+    <a href="index.html#projeler">← PROJELER</a>
+</header>
+
+<div class="hero">
+    <div>
+        <small>BEAUTY / FRAGRANCE CAMPAIGN</small>
+        <h1>Daisy – Marc Jacobs</h1>
+    </div>
+</div>
+
+<section>
+    <h2>Doğanın Zarafeti, Kokunun Büyüsü</h2>
+
+    <p>
+        Papatyaların doğal güzelliği, suyun ferahlığı ve altın tonlarındaki güneş ışığından ilham alan sinematik bir parfüm kampanyası. Marc Jacobs Daisy'nin zarif karakterini duyusal bir görsel anlatımla buluşturan, yapay zekâ destekli bağımsız konsept reklam çalışması.
+    </p>
+
+    <div class="details">
+        <div>
+            <small>KATEGORİ</small>
+            <p>Moda & Güzellik</p>
+        </div>
+        <div>
+            <small>PROJE TÜRÜ</small>
+            <p>Parfüm Reklam Konsepti</p>
+        </div>
+        <div>
+            <small>HİZMET</small>
+            <p>Ürün Görselleştirme & Reklam Filmi</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Reklam Filmi</h2>
+    <video controls playsinline preload="metadata" poster="assets/daisy-kapak.png">
+        <source src="assets/daisy-parfum-video.mp4" type="video/mp4">
+    </video>
+</section>
+
+<section>
+    <h2>Kampanya Görselleri</h2>
+
+    <div class="gallery">
+        <img src="assets/daisy-01.png" alt="Daisy kampanya görseli 1" loading="lazy" onclick="openImage(this)">
+        <img src="assets/daisy-02.png" alt="Daisy kampanya görseli 2" loading="lazy" onclick="openImage(this)">
+        <img src="assets/daisy-03.png" alt="Daisy kampanya görseli 3" loading="lazy" onclick="openImage(this)">
+        <img src="assets/daisy-04.png" alt="Daisy kampanya görseli 4" loading="lazy" onclick="openImage(this)">
+    </div>
+</section>
+
+<div class="lightbox" id="lightbox" onclick="this.style.display='none'">
+    <img id="largeImage" alt="Büyütülmüş kampanya görseli">
+</div>
+
+<footer>
+    <p>SHIRORA | CREATIVE VISUAL STUDIO</p>
+    <a href="index.html#projeler">← TÜM PROJELERE DÖN</a>
+</footer>
+
+<script>
+function openImage(img) {
+    document.getElementById('largeImage').src = img.src;
+    document.getElementById('lightbox').style.display = 'flex';
+}
+document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') {
+        document.getElementById('lightbox').style.display = 'none';
+    }
+});
+</script>
+
+</body>
+</html>
