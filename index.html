@@ -664,7 +664,223 @@ footer span { color: var(--gold); }
     </div>
   </div>
 </section>
+<style>
+#donusum {
+    padding: 80px 5%;
+    background: #f3eee5;
+    color: #241812;
+}
+.shirora-compare-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    max-width: 1400px;
+    margin: 40px auto 0;
+}
+.shirora-compare-card {
+    background: #fffaf3;
+    border: 1px solid #b9966255;
+    overflow: hidden;
+}
+.shirora-compare {
+    position: relative;
+    aspect-ratio: 16/9;
+    overflow: hidden;
+    --position: 50%;
+    background: #241812;
+}
+.shirora-compare img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    pointer-events: none;
+}
+.shirora-compare .before {
+    clip-path: inset(0 calc(100% - var(--position)) 0 0);
+}
+.shirora-compare-line {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: var(--position);
+    width: 2px;
+    background: white;
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+.shirora-compare-handle {
+    position: absolute;
+    top: 50%;
+    left: var(--position);
+    transform: translate(-50%, -50%);
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #b99662;
+    border: 2px solid white;
+    color: white;
+    display: grid;
+    place-items: center;
+    font-size: 20px;
+    pointer-events: none;
+}
+.shirora-compare input {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: ew-resize;
+    z-index: 5;
+    touch-action: pan-y;
+}
+.shirora-compare:focus-within {
+    outline: 2px solid #b99662;
+    outline-offset: 3px;
+}
+.shirora-label {
+    position: absolute;
+    top: 12px;
+    padding: 6px 10px;
+    background: #241812bb;
+    color: white;
+    font-size: 10px;
+    letter-spacing: 1px;
+    pointer-events: none;
+}
+.shirora-label-left {
+    left: 12px;
+}
+.shirora-label-right {
+    right: 12px;
+}
+.shirora-compare-info {
+    padding: 20px;
+    text-align: center;
+}
+.shirora-compare-info h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px;
+    margin: 0 0 8px;
+}
+.shirora-compare-info p {
+    font-size: 12px;
+    line-height: 1.6;
+    margin: 0;
+}
+@media (max-width: 1000px) {
+    .shirora-compare-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+@media (max-width: 600px) {
+    .shirora-compare-grid {
+        grid-template-columns: 1fr;
+    }
+    #donusum {
+        padding: 50px 5%;
+    }
+}
+</style>
 
+<section class="section" id="donusum">
+    <div class="section-heading">
+        <div class="eyebrow">BEFORE &amp; AFTER</div>
+        <h2>Dönüşümün Gücünü Keşfedin</h2>
+        <p>Hayal gücü ve yapay zekâ ile sıradan görüntülerden etkileyici görsel deneyimlere.</p>
+        <p>Değişimi keşfetmek için çizgiyi sağa veya sola kaydırın.</p>
+    </div>
+
+    <div class="shirora-compare-grid" id="shiroraCompareGrid"></div>
+</section>
+
+<script>
+(function () {
+    const projects = [
+        {
+            file: "salon",
+            title: "İç Mekân",
+            description: "Boş bir mekândan estetik bir yaşam alanına."
+        },
+        {
+            file: "villa",
+            title: "Dış Mimari",
+            description: "Boş bir arsadan etkileyici bir mimari konsepte."
+        },
+        {
+            file: "parfum",
+            title: "Parfüm",
+            description: "Sade ürün çekiminden lüks reklam kampanyasına."
+        },
+        {
+            file: "canta",
+            title: "Moda & Aksesuar",
+            description: "Ürün kimliğinden güçlü bir marka atmosferine."
+        },
+        {
+            file: "kolye",
+            title: "Mücevher",
+            description: "Zarif detaylardan göz alıcı bir sunuma."
+        },
+        {
+            file: "serum",
+            title: "Kozmetik & Bakım",
+            description: "Katalog görselinden sinematik ürün reklamına."
+        }
+    ];
+
+    const grid = document.getElementById("shiroraCompareGrid");
+
+    projects.forEach(function (project) {
+        const card = document.createElement("article");
+        card.className = "shirora-compare-card";
+
+        card.innerHTML = `
+            <div class="shirora-compare">
+                <img src="assets/${project.file}-02.png"
+                     alt="${project.title} sonrası"
+                     loading="lazy">
+
+                <img class="before"
+                     src="assets/${project.file}-01.png"
+                     alt="${project.title} öncesi"
+                     loading="lazy">
+
+                <span class="shirora-label shirora-label-left">ÖNCESİ</span>
+                <span class="shirora-label shirora-label-right">SONRASI</span>
+
+                <div class="shirora-compare-line"></div>
+                <div class="shirora-compare-handle">↔</div>
+
+                <input type="range"
+                       min="0"
+                       max="100"
+                       value="50"
+                       aria-label="${project.title} öncesi sonrası karşılaştırması">
+            </div>
+
+            <div class="shirora-compare-info">
+                <h3>${project.title}</h3>
+                <p>${project.description}</p>
+            </div>
+        `;
+
+        grid.appendChild(card);
+
+        const slider = card.querySelector("input");
+        const comparison = card.querySelector(".shirora-compare");
+
+        slider.addEventListener("input", function () {
+            comparison.style.setProperty(
+                "--position", slider.value + "%"
+            );
+        });
+    });
+})();
+</script>
 <section class="section" id="hizmetler">
   <div class="section-heading">
     <div class="eyebrow">Our Services</div>
