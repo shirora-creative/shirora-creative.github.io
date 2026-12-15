@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Miu Miu – Summer Elegance | SHIRORA</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    background: #f3eee5;
+    color: #241812;
+    font-family: 'Montserrat', sans-serif;
+}
+header {
+    background: #241812;
+    padding: 20px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+header img {
+    width: 120px;
+}
+header a {
+    color: #d4b27c;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+.hero {
+    min-height: 75vh;
+    background: linear-gradient(
+        to top,
+        rgba(36,24,18,.75),
+        transparent 65%
+    ), url('assets/miumiu-kapak.png') center/cover no-repeat;
+    display: flex;
+    align-items: flex-end;
+    padding: 60px 8%;
+    color: #fff;
+}
+.hero small {
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(42px,6vw,85px);
+    font-weight: 500;
+    margin: 12px 0;
+}
+section {
+    max-width: 1250px;
+    margin: auto;
+    padding: 65px 6%;
+}
+h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-weight: 500;
+    margin: 0 0 25px;
+}
+p {
+    font-size: 14px;
+    line-height: 1.9;
+}
+.details {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+    border-top: 1px solid #cbb99f;
+    margin-top: 35px;
+    padding-top: 30px;
+}
+.details small {
+    color: #947344;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+.details p {
+    margin-bottom: 0;
+}
+.film {
+    background: #241812;
+    color: #f3eee5;
+    max-width: none;
+    text-align: center;
+}
+video {
+    width: 100%;
+    max-height: 75vh;
+    object-fit: contain;
+    display: block;
+    background: #241812;
+}
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 18px;
+}
+.gallery img {
+    width: 100%;
+    aspect-ratio: 9/16;
+    object-fit: contain;
+    display: block;
+    cursor: zoom-in;
+    transition: transform .3s;
+}
+.gallery img:hover {
+    transform: scale(1.025);
+}
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(20,13,9,.96);
+    z-index: 999;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+.lightbox img {
+    max-width: 95%;
+    max-height: 90vh;
+    object-fit: contain;
+}
+.close {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+    background: transparent;
+    border: 0;
+}
+.note {
+    font-size: 11px;
+    color: #796b5e;
+    margin-top: 35px;
+}
+.back {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 25px;
+    border: 1px solid #b99662;
+    color: #241812;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+footer {
+    background: #241812;
+    color: #d4b27c;
+    text-align: center;
+    padding: 30px;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+@media(max-width:768px) {
+    .hero {
+        min-height: 50vh;
+        padding: 30px 6%;
+    }
+    .details {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    .gallery {
+        grid-template-columns: repeat(2,1fr);
+        gap: 12px;
+    }
+    section {
+        padding: 40px 6%;
+    }
+    h2 {
+        font-size: 34px;
+    }
+    header img {
+        width: 95px;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <a href="index.html">
+        <img src="assets/shirora-logo.png" alt="SHIRORA">
+    </a>
+    <a href="index.html#projeler">← PORTFÖYE DÖN</a>
+</header>
+
+<div class="hero">
+    <div>
+        <small>Fashion / Eyewear Campaign</small>
+        <h1>Miu Miu – Summer Elegance</h1>
+    </div>
+</div>
+
+<section>
+    <h2>Yazın Zamansız Zarafeti</h2>
+    <p>
+        Akdeniz'in güneşle buluşan kıyılarından ilham alan,
+        yaz stilini ve sofistike zarafeti bir araya getiren
+        sinematik bir gözlük reklam konsepti.
+        Miu Miu'nun karakteristik tasarımı; doğal ışık,
+        sıcak renk paleti ve lüks tatil atmosferiyle
+        yeniden yorumlanıyor.
+    </p>
+
+    <div class="details">
+        <div>
+            <small>KATEGORİ</small>
+            <p>Moda &amp; Aksesuar</p>
+        </div>
+        <div>
+            <small>KONSEPT</small>
+            <p>Summer Elegance</p>
+        </div>
+        <div>
+            <small>HİZMET</small>
+            <p>AI Görselleştirme &amp; Sinematik Film</p>
+        </div>
+    </div>
+</section>
+
+<section class="film">
+    <h2>Proje Filmi</h2>
+    <video controls playsinline preload="metadata">
+        <source src="assets/miumiu-video.mp4" type="video/mp4">
+    </video>
+</section>
+
+<section>
+    <h2>Görsel Galeri</h2>
+
+    <div class="gallery">
+        <img src="assets/miumiu-01.png" alt="Miu Miu moda çekimi" onclick="openImage(this.src)">
+        <img src="assets/miumiu-02.png" alt="Miu Miu lifestyle çekimi" onclick="openImage(this.src)">
+        <img src="assets/miumiu-03.png" alt="Miu Miu gözlük detayı" onclick="openImage(this.src)">
+        <img src="assets/miumiu-04.png" alt="Miu Miu ürün çekimi" onclick="openImage(this.src)">
+    </div>
+
+    <p class="note">
+        Bu çalışma SHIRORA Creative Studio tarafından
+        hazırlanan bağımsız bir yaratıcı reklam konseptidir.
+        Miu Miu markasının resmi reklam kampanyası değildir.
+    </p>
+
+    <a class="back" href="index.html#projeler">
+        ← TÜM PROJELERE DÖN
+    </a>
+</section>
+
+<div class="lightbox" id="lightbox" onclick="closeImage()">
+    <button class="close" aria-label="Kapat">&times;</button>
+    <img id="largeImage" alt="Büyük proje görseli">
+</div>
+
+<footer>
+    © 2026 SHIRORA | CREATIVE VISUAL STUDIO
+</footer>
+
+<script>
+function openImage(src) {
+    document.getElementById('largeImage').src = src;
+    document.getElementById('lightbox').style.display = 'flex';
+    document.body.style.overflow = 'hidden';
+}
+function closeImage() {
+    document.getElementById('lightbox').style.display = 'none';
+    document.body.style.overflow = '';
+}
+document.addEventListener('keydown', function(e) {
+    if(e.key === 'Escape') closeImage();
+});
+</script>
+
+</body>
+</html>
