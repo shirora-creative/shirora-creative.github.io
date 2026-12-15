@@ -785,7 +785,109 @@ footer span { color: var(--gold); }
     }
 }
 </style>
+<style>
+.shirora-film-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: 40px auto 0;
+}
 
+.shirora-film-card {
+  text-align: center;
+  min-width: 0;
+}
+
+.shirora-film-card video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  object-fit: contain;
+  background: #241812;
+  border: 1px solid #b99662;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(36,24,18,0.12);
+  box-sizing: border-box;
+}
+
+.shirora-film-card h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 27px;
+  font-weight: 500;
+  color: #241812;
+  margin: 20px 0 8px;
+}
+
+.shirora-film-card p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #786457;
+}
+
+@media (max-width: 768px) {
+  .shirora-film-grid {
+    grid-template-columns: 1fr;
+    max-width: 340px;
+    gap: 35px;
+  }
+}
+</style>
+
+<section class="section" id="portfoy-filmleri">
+  <div class="section-heading">
+    <div class="eyebrow">SHIRORA SHOWREEL</div>
+    <h2>Portföy Filmlerimiz</h2>
+    <p>Yaratıcılığın, estetiğin ve teknolojinin
+    buluştuğu görsel deneyimleri keşfedin.</p>
+  </div>
+
+  <div class="shirora-film-grid">
+
+    <div class="shirora-film-card">
+      <video controls playsinline preload="metadata">
+        <source src="assets/mimarlik-portfoyumuz.mp4"
+        type="video/mp4">
+      </video>
+      <h3>Mimari Portföyümüz</h3>
+      <p>Mekânlara hayat veren mimari
+      görselleştirmeler ve sinematik filmler.</p>
+    </div>
+
+    <div class="shirora-film-card">
+      <video controls playsinline preload="metadata">
+        <source src="assets/moda-guzellik-portfoyumuz.mp4"
+        type="video/mp4">
+      </video>
+      <h3>Moda &amp; Güzellik</h3>
+      <p>Markaların karakterini yansıtan
+      estetik ve yaratıcı kampanyalar.</p>
+    </div>
+
+    <div class="shirora-film-card">
+      <video controls playsinline preload="metadata">
+        <source src="assets/reklam-portfoyumuz.mp4"
+        type="video/mp4">
+      </video>
+      <h3>Reklam &amp; Ürün</h3>
+      <p>Ürünleri unutulmaz marka deneyimlerine
+      dönüştüren sinematik reklam filmleri.</p>
+    </div>
+
+  </div>
+</section>
+
+<script>
+document.querySelectorAll('#portfoy-filmleri video')
+.forEach(function(video) {
+  video.addEventListener('play', function() {
+    document.querySelectorAll('#portfoy-filmleri video')
+    .forEach(function(other) {
+      if (other !== video) other.pause();
+    });
+  });
+});
+</script>
 <section class="section" id="donusum">
     <div class="section-heading">
         <div class="eyebrow">BEFORE &amp; AFTER</div>
